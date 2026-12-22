@@ -1,0 +1,26 @@
+{
+ "decoded_frames": 288,
+ "sampled_size": [
+  480,
+  320
+ ],
+ "min_left_top_right_bottom": [
+  28,
+  18,
+  28,
+  16
+ ],
+ "edge_frames": [
+  235,
+  162,
+  102,
+  142
+ ],
+ "frame_mae_range": [
+  4.382055282592773,
+  11.152213096618652
+ ],
+ "similar": 183,
+ "largest": 69,
+ "seam": 10.67743968963623
+}

@@ -1,0 +1,11 @@
+{
+  "decoded_frames": 4842,
+  "seconds": 201.75,
+  "chapters": 18,
+  "action_panels_confirmed": 130,
+  "max_panel_mean_absolute_error_8bit": 3.0827,
+  "stationary_base_parts": 8,
+  "travel_sequences_checked": 122,
+  "min_highlight_pixels_in_576x324": 103,
+  "sha256": "cd6d90d0962e6766cfd6a58108112f3c4955558577a4d8dbadac442392782781"
+}

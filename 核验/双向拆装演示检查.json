@@ -1,0 +1,18 @@
+{
+ "part_roots": 123,
+ "markings": 310,
+ "sha256": "603a859759f6423b2a047465eb93f80da636feb2d9aa228602d06da8aa51c77a",
+ "same_mesh_data": true,
+ "01 组装": {
+  "frames_checked": 261,
+  "steps": 130,
+  "max_position_error_mm": 2.9802322387695312e-05,
+  "seconds": 201.70833333333334
+ },
+ "02 拆解": {
+  "frames_checked": 261,
+  "steps": 130,
+  "max_position_error_mm": 2.9802322387695312e-05,
+  "seconds": 201.70833333333334
+ }
+}

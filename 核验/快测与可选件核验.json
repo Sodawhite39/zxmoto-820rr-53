@@ -1,0 +1,519 @@
+{
+ "快测": {
+  "project": {
+   "file": "00_Test.3mf",
+   "source": "00_Test.3mf",
+   "sha256": "6f8a50bc336de0a3d1b1501b9b1bfad6d4cf0cfadfd0e8d0a25018d7e83db8b4",
+   "source_sha256": "ec4e20c39ae00ee391b579168e4efc8bf1ec2ae33ca73403ea537d118f047221",
+   "ok": true,
+   "objects": 3,
+   "names": [
+    "T11",
+    "T12",
+    "T13"
+   ],
+   "max_coordinate_error_mm": 1.573e-05,
+   "unsliced": true,
+   "readback": true,
+   "preset": {
+    "printer_model": "Bambu Lab X2D",
+    "printer_settings_id": "Bambu Lab X2D 0.4 nozzle",
+    "printable_area": [
+     "0x0",
+     "256x0",
+     "256x256",
+     "0x256"
+    ],
+    "printable_height": "261",
+    "nozzle_diameter": [
+     "0.4",
+     "0.4"
+    ],
+    "curr_bed_type": "Textured PEI Plate",
+    "print_settings_id": "0.08mm High Quality @BBL X2D",
+    "filament_settings_id": [
+     "Bambu PLA Basic @BBL X2D 0.4 nozzle"
+    ],
+    "filament_type": [
+     "PLA"
+    ],
+    "filament_colour": [
+     "#505664"
+    ],
+    "different_settings_to_system": [
+     "resolution;wall_generator;wall_loops",
+     "",
+     ""
+    ],
+    "extruder_nozzle_count": [
+     "1",
+     "1"
+    ],
+    "extruder_nozzle_diameter": [
+     "0.4",
+     "0.4"
+    ],
+    "extruder_nozzle_volume_type": [
+     "Standard",
+     "Standard"
+    ],
+    "extruder_nozzle_slot": [
+     "0",
+     "1"
+    ],
+    "wall_generator": "arachne",
+    "resolution": "0.006",
+    "support_top_z_distance": "0.08",
+    "wall_loops": "3",
+    "enable_support": "0",
+    "support_type": "tree(auto)",
+    "support_threshold_angle": "15",
+    "layer_height": "0.08",
+    "initial_layer_print_height": "0.2",
+    "sparse_infill_density": "15%",
+    "nozzle_temperature": [
+     "220",
+     "220",
+     "220",
+     "220",
+     "220",
+     "220"
+    ],
+    "nozzle_temperature_initial_layer": [
+     "220",
+     "220",
+     "220",
+     "220",
+     "220",
+     "220"
+    ],
+    "textured_plate_temp": [
+     "55"
+    ],
+    "textured_plate_temp_initial_layer": [
+     "55"
+    ]
+   },
+   "triangles": 7328,
+   "layers": 141,
+   "max_z_mm": 11.4,
+   "seconds": 4257,
+   "grams": 8.453,
+   "warning": "",
+   "support_seconds": 0,
+   "audit": {
+    "features": {
+     "Custom": 2,
+     "Inner wall": 1531,
+     "Outer wall": 1521,
+     "Bottom surface": 3,
+     "Internal solid infill": 837,
+     "Sparse infill": 226,
+     "Floating vertical shell": 67,
+     "Bridge": 19,
+     "Top surface": 56,
+     "Gap infill": 49,
+     "Overhang wall": 59
+    },
+    "extra": {},
+    "parts": {
+     "T11": {
+      "expected": 5.6,
+      "first": 0.2,
+      "last": 5.56,
+      "delta": 0.04,
+      "layers": 68,
+      "gaps": []
+     },
+     "T12": {
+      "expected": 11.4,
+      "first": 0.2,
+      "last": 11.4,
+      "delta": -0.0,
+      "layers": 141,
+      "gaps": []
+     },
+     "T13": {
+      "expected": 9.4,
+      "first": 0.2,
+      "last": 9.4,
+      "delta": -0.0,
+      "layers": 116,
+      "gaps": []
+     }
+    }
+   }
+  },
+  "stl": {
+   "T11": {
+    "sha256": "75c15d9d2773d949cb3e5ac1342e0d5547e306b1943583a0f68dcb4c2cf2fc8d",
+    "warnings": []
+   },
+   "T12": {
+    "sha256": "b8373b2cdfa1e4d22e4e898284ade1a0165a5159c84084b86d98c31d4b1fcd9d",
+    "warnings": []
+   },
+   "T13": {
+    "sha256": "f50b59b02a04e1cd78416068cfbe2c57abc42791119818522132210573f7929b",
+    "warnings": []
+   }
+  }
+ },
+ "风挡脚": {
+  "project": {
+   "file": "00_Graphite_Tree.3mf",
+   "source": "00_Graphite_Tree.3mf",
+   "sha256": "27c07c290641321d39e77721510deddc8b64935ac2d5658d8a21dc6409987c15",
+   "source_sha256": "7a3f86c5beadfc873839d9d0e722cd39201187236643fd9c322c954c4656fe5a",
+   "ok": true,
+   "objects": 2,
+   "names": [
+    "V01",
+    "V02"
+   ],
+   "max_coordinate_error_mm": 7.85e-06,
+   "unsliced": true,
+   "readback": true,
+   "preset": {
+    "printer_model": "Bambu Lab X2D",
+    "printer_settings_id": "Bambu Lab X2D 0.4 nozzle",
+    "printable_area": [
+     "0x0",
+     "256x0",
+     "256x256",
+     "0x256"
+    ],
+    "printable_height": "261",
+    "nozzle_diameter": [
+     "0.4",
+     "0.4"
+    ],
+    "curr_bed_type": "Textured PEI Plate",
+    "print_settings_id": "0.08mm High Quality @BBL X2D",
+    "filament_settings_id": [
+     "Bambu PLA Basic @BBL X2D 0.4 nozzle"
+    ],
+    "filament_type": [
+     "PLA"
+    ],
+    "filament_colour": [
+     "#505664"
+    ],
+    "different_settings_to_system": [
+     "enable_support;resolution;wall_generator;wall_loops",
+     "",
+     ""
+    ],
+    "extruder_nozzle_count": [
+     "1",
+     "1"
+    ],
+    "extruder_nozzle_diameter": [
+     "0.4",
+     "0.4"
+    ],
+    "extruder_nozzle_volume_type": [
+     "Standard",
+     "Standard"
+    ],
+    "extruder_nozzle_slot": [
+     "0",
+     "1"
+    ],
+    "wall_generator": "arachne",
+    "resolution": "0.006",
+    "support_top_z_distance": "0.08",
+    "wall_loops": "3",
+    "enable_support": "1",
+    "support_type": "tree(auto)",
+    "support_threshold_angle": "15",
+    "layer_height": "0.08",
+    "initial_layer_print_height": "0.2",
+    "sparse_infill_density": "15%",
+    "nozzle_temperature": [
+     "220",
+     "220",
+     "220",
+     "220",
+     "220",
+     "220"
+    ],
+    "nozzle_temperature_initial_layer": [
+     "220",
+     "220",
+     "220",
+     "220",
+     "220",
+     "220"
+    ],
+    "textured_plate_temp": [
+     "55"
+    ],
+    "textured_plate_temp_initial_layer": [
+     "55"
+    ]
+   },
+   "triangles": 1498,
+   "layers": 115,
+   "max_z_mm": 9.32,
+   "seconds": 2946,
+   "grams": 5.114,
+   "warning": "",
+   "support_seconds": 564.14,
+   "audit": {
+    "features": {
+     "Custom": 2,
+     "Support": 82,
+     "Inner wall": 544,
+     "Outer wall": 471,
+     "Bottom surface": 1,
+     "Internal solid infill": 32,
+     "Sparse infill": 116,
+     "Floating vertical shell": 34,
+     "Bridge": 6,
+     "Overhang wall": 5,
+     "Gap infill": 8,
+     "Top surface": 7,
+     "Support interface": 3
+    },
+    "extra": {},
+    "parts": {
+     "V01": {
+      "expected": 8.84,
+      "first": 0.2,
+      "last": 8.84,
+      "delta": 0.0,
+      "layers": 109,
+      "gaps": []
+     },
+     "V02": {
+      "expected": 9.32,
+      "first": 0.2,
+      "last": 9.32,
+      "delta": -0.0,
+      "layers": 115,
+      "gaps": []
+     }
+    }
+   }
+  },
+  "stl": {
+   "V01": {
+    "sha256": "aa9d486113fdb9efa29d80866161020a88e80f62c9e2d3d59ecc76f52bc63cb6",
+    "warnings": []
+   },
+   "V02": {
+    "sha256": "5dfca23d1d513fa8249384d6a49ff760eb28109fffe2a9f10abeba791f784cd2",
+    "warnings": [
+     {
+      "severity": "warning",
+      "code": "printing.overhang_angle",
+      "message": "down-facing surface angle from horizontal 0 deg is under the 45 deg recommended minimum",
+      "location": "1.0345, 41.2155, 7.02",
+      "hint": "support it, chamfer it to at least 45 deg from horizontal, or turn the part",
+      "items": [],
+      "rule": "printing.overhang_angle",
+      "value": 0.0,
+      "limit": 45.0,
+      "unit": "deg",
+      "op": "min",
+      "source": "Protolabs Network (Hubs), How to design parts for FDM 3D printing",
+      "refs": []
+     }
+    ]
+   }
+  }
+ },
+ "低弧": {
+  "project": {
+   "file": "00_Screen_Tree.3mf",
+   "source": "00_Screen_Tree.3mf",
+   "sha256": "b082c27e5f4d0e5f081d2bcd06961ffbf20df442621f98a9130863fd248370a9",
+   "source_sha256": "b710e1bc98d2ace4f1493fe05a2595c579f5f83afcae1ac70a76489ec6a914e4",
+   "ok": true,
+   "objects": 1,
+   "names": [
+    "H06S"
+   ],
+   "max_coordinate_error_mm": 7.68e-06,
+   "unsliced": true,
+   "readback": true,
+   "preset": {
+    "printer_model": "Bambu Lab X2D",
+    "printer_settings_id": "Bambu Lab X2D 0.4 nozzle",
+    "printable_area": [
+     "0x0",
+     "256x0",
+     "256x256",
+     "0x256"
+    ],
+    "printable_height": "261",
+    "nozzle_diameter": [
+     "0.4",
+     "0.4"
+    ],
+    "curr_bed_type": "Textured PEI Plate",
+    "print_settings_id": "0.08mm High Quality @BBL X2D",
+    "filament_settings_id": [
+     "Bambu PLA Basic @BBL X2D 0.4 nozzle"
+    ],
+    "filament_type": [
+     "PLA"
+    ],
+    "filament_colour": [
+     "#759DB6"
+    ],
+    "different_settings_to_system": [
+     "enable_support;resolution;wall_generator;wall_loops",
+     "",
+     ""
+    ],
+    "extruder_nozzle_count": [
+     "1",
+     "1"
+    ],
+    "extruder_nozzle_diameter": [
+     "0.4",
+     "0.4"
+    ],
+    "extruder_nozzle_volume_type": [
+     "Standard",
+     "Standard"
+    ],
+    "extruder_nozzle_slot": [
+     "0",
+     "1"
+    ],
+    "wall_generator": "arachne",
+    "resolution": "0.006",
+    "support_top_z_distance": "0.08",
+    "wall_loops": "3",
+    "enable_support": "1",
+    "support_type": "tree(auto)",
+    "support_threshold_angle": "15",
+    "layer_height": "0.08",
+    "initial_layer_print_height": "0.2",
+    "sparse_infill_density": "15%",
+    "nozzle_temperature": [
+     "220",
+     "220",
+     "220",
+     "220",
+     "220",
+     "220"
+    ],
+    "nozzle_temperature_initial_layer": [
+     "220",
+     "220",
+     "220",
+     "220",
+     "220",
+     "220"
+    ],
+    "textured_plate_temp": [
+     "55"
+    ],
+    "textured_plate_temp_initial_layer": [
+     "55"
+    ]
+   },
+   "triangles": 100208,
+   "layers": 451,
+   "max_z_mm": 36.2,
+   "seconds": 3077,
+   "grams": 5.517,
+   "warning": "",
+   "support_seconds": 375.42,
+   "audit": {
+    "features": {
+     "Custom": 2,
+     "Support": 102,
+     "Brim": 1,
+     "Inner wall": 610,
+     "Outer wall": 612,
+     "Overhang wall": 16,
+     "Support interface": 6,
+     "Internal solid infill": 15
+    },
+    "extra": {},
+    "parts": {
+     "H06S": {
+      "expected": 36.17,
+      "first": 0.2,
+      "last": 36.2,
+      "delta": -0.03,
+      "layers": 451,
+      "gaps": []
+     }
+    }
+   }
+  },
+  "stl": {
+   "H06S": {
+    "sha256": "f480d4d2e677faae94b4347a9973fde4e9f80c94c98c785b84e2994f22bc0188",
+    "warnings": [
+     {
+      "severity": "warning",
+      "code": "printing.overhang_angle",
+      "message": "down-facing surface angle from horizontal 0.2484 deg is under the 45 deg recommended minimum",
+      "location": "46.0712, 7.6845, 8.1268",
+      "hint": "support it, chamfer it to at least 45 deg from horizontal, or turn the part",
+      "items": [],
+      "rule": "printing.overhang_angle",
+      "value": 0.248372849,
+      "limit": 45.0,
+      "unit": "deg",
+      "op": "min",
+      "source": "Protolabs Network (Hubs), How to design parts for FDM 3D printing",
+      "refs": []
+     },
+     {
+      "severity": "warning",
+      "code": "printing.overhang_angle",
+      "message": "down-facing surface angle from horizontal 0.3181 deg is under the 45 deg recommended minimum",
+      "location": "46.0344, 43.3872, 8.1268",
+      "hint": "support it, chamfer it to at least 45 deg from horizontal, or turn the part",
+      "items": [],
+      "rule": "printing.overhang_angle",
+      "value": 0.318092993,
+      "limit": 45.0,
+      "unit": "deg",
+      "op": "min",
+      "source": "Protolabs Network (Hubs), How to design parts for FDM 3D printing",
+      "refs": []
+     },
+     {
+      "severity": "warning",
+      "code": "printing.overhang_angle",
+      "message": "down-facing surface angle from horizontal 31.75 deg is under the 45 deg recommended minimum",
+      "location": "28.0211, 25.2452, 28.7128",
+      "hint": "support it, chamfer it to at least 45 deg from horizontal, or turn the part",
+      "items": [],
+      "rule": "printing.overhang_angle",
+      "value": 31.748421336,
+      "limit": 45.0,
+      "unit": "deg",
+      "op": "min",
+      "source": "Protolabs Network (Hubs), How to design parts for FDM 3D printing",
+      "refs": []
+     },
+     {
+      "severity": "warning",
+      "code": "printing.overhang_angle",
+      "message": "down-facing surface angle from horizontal 40.65 deg is under the 45 deg recommended minimum",
+      "location": "49.1369, 25.4014, 10.895",
+      "hint": "support it, chamfer it to at least 45 deg from horizontal, or turn the part",
+      "items": [],
+      "rule": "printing.overhang_angle",
+      "value": 40.64881238,
+      "limit": 45.0,
+      "unit": "deg",
+      "op": "min",
+      "source": "Protolabs Network (Hubs), How to design parts for FDM 3D printing",
+      "refs": []
+     }
+    ]
+   }
+  }
+ }
+}

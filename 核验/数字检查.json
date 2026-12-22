@@ -1,0 +1,3835 @@
+{
+  "checked_parts": 136,
+  "placed_parts": 123,
+  "disassembly_moves": 130,
+  "static_pairs": 7503,
+  "angles": [
+    -15.0,
+    -14.5,
+    -14.0,
+    -13.5,
+    -13.0,
+    -12.5,
+    -12.0,
+    -11.5,
+    -11.0,
+    -10.5,
+    -10.0,
+    -9.5,
+    -9.0,
+    -8.5,
+    -8.0,
+    -7.5,
+    -7.0,
+    -6.5,
+    -6.0,
+    -5.5,
+    -5.0,
+    -4.5,
+    -4.0,
+    -3.5,
+    -3.0,
+    -2.5,
+    -2.0,
+    -1.5,
+    -1.0,
+    -0.5,
+    0.0,
+    0.5,
+    1.0,
+    1.5,
+    2.0,
+    2.5,
+    3.0,
+    3.5,
+    4.0,
+    4.5,
+    5.0,
+    5.5,
+    6.0,
+    6.5,
+    7.0,
+    7.5,
+    8.0,
+    8.5,
+    9.0,
+    9.5,
+    10.0,
+    10.5,
+    11.0,
+    11.5,
+    12.0,
+    12.5,
+    13.0,
+    13.5,
+    14.0,
+    14.5,
+    15.0
+  ],
+  "swept_mm": {
+    "A": {
+      "A11": [
+        0.18,
+        0.18,
+        0.18
+      ],
+      "D01R": [
+        0.59,
+        0.3,
+        0.01
+      ],
+      "D01L": [
+        0.01,
+        0.3,
+        0.59
+      ],
+      "D04R": [
+        2.5,
+        2.21,
+        1.92
+      ],
+      "D04L": [
+        1.92,
+        2.21,
+        2.5
+      ],
+      "D05": [
+        0.8441,
+        1.0094,
+        0.8441
+      ]
+    },
+    "B": {
+      "B11": [
+        0.18,
+        0.18,
+        0.18
+      ],
+      "C01R": [
+        0.59,
+        0.3,
+        0.01
+      ],
+      "C01L": [
+        0.01,
+        0.3,
+        0.59
+      ],
+      "C07": [
+        0.69,
+        0.8792,
+        0.69
+      ],
+      "C02": [
+        1.858,
+        1.858,
+        1.858
+      ],
+      "C03": [
+        2.8263,
+        2.8263,
+        2.8263
+      ],
+      "C06": [
+        0.2981,
+        0.4806,
+        0.7357
+      ]
+    }
+  },
+  "max_z_delta_mm": 0.075,
+  "geometry_warnings": {
+    "悬垂": 82,
+    "窄缝": 17,
+    "桥接": 13,
+    "尖边": 17,
+    "细孔": 3
+  },
+  "affected": 92,
+  "blender": {
+    "parts": 123,
+    "graphics": 310,
+    "cameras": 26,
+    "checks": [
+      [
+        0.5,
+        2.1073424255447017e-05,
+        1.7071424778386354e-05
+      ],
+      [
+        1.0,
+        4.231116433292831e-05,
+        2.9933003112651775e-05
+      ],
+      [
+        0.0,
+        0.0,
+        0.0
+      ]
+    ]
+  },
+  "max_view_error_mm": 7.508562643358995e-05,
+  "plate_checks": {
+    "00_Test": {
+      "sha256": "e49549324daf82aa33e90f965d991a07c248d74e1d56ab8ab752cf28b60972a3",
+      "source_sha256": "2f0e4b3ed6e7c3c8fad0678c935892440e55d416fd41d26d57b73932614d4613",
+      "max_coordinate_error_mm": 1.486e-05,
+      "preset": {
+        "printer_model": "Bambu Lab X2D",
+        "printer_settings_id": "Bambu Lab X2D 0.4 nozzle",
+        "printable_area": [
+          "0x0",
+          "256x0",
+          "256x256",
+          "0x256"
+        ],
+        "printable_height": "261",
+        "nozzle_diameter": [
+          "0.4",
+          "0.4"
+        ],
+        "curr_bed_type": "Textured PEI Plate",
+        "print_settings_id": "0.08mm High Quality @BBL X2D",
+        "filament_settings_id": [
+          "Bambu PLA Basic @BBL X2D 0.4 nozzle"
+        ],
+        "filament_type": [
+          "PLA"
+        ],
+        "filament_colour": [
+          "#505664"
+        ],
+        "different_settings_to_system": [
+          "resolution;wall_generator;wall_loops",
+          "",
+          ""
+        ],
+        "extruder_nozzle_count": [
+          "1",
+          "1"
+        ],
+        "extruder_nozzle_diameter": [
+          "0.4",
+          "0.4"
+        ],
+        "extruder_nozzle_volume_type": [
+          "Standard",
+          "Standard"
+        ],
+        "extruder_nozzle_slot": [
+          "0",
+          "1"
+        ],
+        "wall_generator": "arachne",
+        "resolution": "0.006",
+        "support_top_z_distance": "0.08",
+        "wall_loops": "3",
+        "enable_support": "0",
+        "support_type": "tree(auto)",
+        "support_threshold_angle": "15",
+        "layer_height": "0.08",
+        "initial_layer_print_height": "0.2",
+        "sparse_infill_density": "15%",
+        "nozzle_temperature": [
+          "220",
+          "220",
+          "220",
+          "220",
+          "220",
+          "220"
+        ],
+        "nozzle_temperature_initial_layer": [
+          "220",
+          "220",
+          "220",
+          "220",
+          "220",
+          "220"
+        ],
+        "textured_plate_temp": [
+          "55"
+        ],
+        "textured_plate_temp_initial_layer": [
+          "55"
+        ]
+      },
+      "unsliced": true,
+      "readback": true,
+      "objects": 13,
+      "triangles": 18596,
+      "grams": 23.626,
+      "seconds": 11175,
+      "layers": 273,
+      "support_seconds": 0,
+      "warning": "",
+      "parts": {
+        "T01": {
+          "stl_sha256": "4ede9affa159b7b54f8c897b087a0b06da82c0cfde216d331b97931f8338a3fe",
+          "z": {
+            "expected": 7.0,
+            "first": 0.2,
+            "last": 7.0,
+            "delta": 0.0,
+            "layers": 86,
+            "gaps": []
+          },
+          "warnings": []
+        },
+        "T02": {
+          "stl_sha256": "fb6a3df4c1b42836e6b20e89d44225be969beada49d146806c4b8b14dd22abf9",
+          "z": {
+            "expected": 12.0,
+            "first": 0.2,
+            "last": 11.96,
+            "delta": 0.04,
+            "layers": 148,
+            "gaps": []
+          },
+          "warnings": []
+        },
+        "T03": {
+          "stl_sha256": "cced4e037f3127c3b2ede89cbd6c1f45b191bbebd20470bc328d013cee1874ad",
+          "z": {
+            "expected": 20.0,
+            "first": 0.2,
+            "last": 20.04,
+            "delta": -0.04,
+            "layers": 249,
+            "gaps": []
+          },
+          "warnings": []
+        },
+        "T04": {
+          "stl_sha256": "3bcfe394003d8b55f41e03694cb4fff13517882d18123db85ad93d2e066cbb31",
+          "z": {
+            "expected": 21.95,
+            "first": 0.2,
+            "last": 21.96,
+            "delta": -0.01,
+            "layers": 273,
+            "gaps": []
+          },
+          "warnings": [
+            "悬垂"
+          ]
+        },
+        "T05": {
+          "stl_sha256": "3d378ed6aae9ad956a02124cb55282bbbbb2c84aebbe87313b11f1801f2aef02",
+          "z": {
+            "expected": 2.1,
+            "first": 0.2,
+            "last": 2.12,
+            "delta": -0.02,
+            "layers": 25,
+            "gaps": []
+          },
+          "warnings": []
+        },
+        "T06": {
+          "stl_sha256": "a219f7330778f36bdc8c603601ee9462ec97d4341eee184087de8e5e32e74483",
+          "z": {
+            "expected": 14.0,
+            "first": 0.2,
+            "last": 13.96,
+            "delta": 0.04,
+            "layers": 173,
+            "gaps": []
+          },
+          "warnings": []
+        },
+        "T07": {
+          "stl_sha256": "edd98f8590f07de969f9b4b9e6c42260697a341529af471f6a9a16dd240291a5",
+          "z": {
+            "expected": 10.0,
+            "first": 0.2,
+            "last": 9.96,
+            "delta": 0.04,
+            "layers": 123,
+            "gaps": []
+          },
+          "warnings": []
+        },
+        "T08": {
+          "stl_sha256": "fa92153992d80529edd9f7a1b639f6a0fe1556e9385ac11c7ef376f4ef4281df",
+          "z": {
+            "expected": 9.85,
+            "first": 0.2,
+            "last": 9.88,
+            "delta": -0.03,
+            "layers": 122,
+            "gaps": []
+          },
+          "warnings": []
+        },
+        "T09": {
+          "stl_sha256": "471c63b4dea866fa0aa54628df98d8308beb1f06a95c1dd18c9279ec1e5eec88",
+          "z": {
+            "expected": 9.0,
+            "first": 0.2,
+            "last": 9.0,
+            "delta": 0.0,
+            "layers": 111,
+            "gaps": []
+          },
+          "warnings": []
+        },
+        "T10": {
+          "stl_sha256": "537fa991c7b0f0c569375e592bde6b19b8b7a257ad36dee91f196b841bebba43",
+          "z": {
+            "expected": 7.0,
+            "first": 0.2,
+            "last": 7.0,
+            "delta": 0.0,
+            "layers": 86,
+            "gaps": []
+          },
+          "warnings": []
+        },
+        "T11": {
+          "stl_sha256": "75c15d9d2773d949cb3e5ac1342e0d5547e306b1943583a0f68dcb4c2cf2fc8d",
+          "z": {
+            "expected": 5.6,
+            "first": 0.2,
+            "last": 5.56,
+            "delta": 0.04,
+            "layers": 68,
+            "gaps": []
+          },
+          "warnings": []
+        },
+        "T12": {
+          "stl_sha256": "b8373b2cdfa1e4d22e4e898284ade1a0165a5159c84084b86d98c31d4b1fcd9d",
+          "z": {
+            "expected": 11.4,
+            "first": 0.2,
+            "last": 11.4,
+            "delta": -0.0,
+            "layers": 141,
+            "gaps": []
+          },
+          "warnings": []
+        },
+        "T13": {
+          "stl_sha256": "f50b59b02a04e1cd78416068cfbe2c57abc42791119818522132210573f7929b",
+          "z": {
+            "expected": 9.4,
+            "first": 0.2,
+            "last": 9.4,
+            "delta": -0.0,
+            "layers": 116,
+            "gaps": []
+          },
+          "warnings": []
+        }
+      }
+    },
+    "01_Tires": {
+      "sha256": "f2e05f718672e9edbae157ff1a4d3dcc968b12e3b3f60848e9c5661ff3f3c7a3",
+      "source_sha256": "d4f3780acb05c6a7aa5b295f4ef17284c61ed1d0389e3f6c0876585eb8aa3227",
+      "max_coordinate_error_mm": 7.68e-06,
+      "preset": {
+        "printer_model": "Bambu Lab X2D",
+        "printer_settings_id": "Bambu Lab X2D 0.4 nozzle",
+        "printable_area": [
+          "0x0",
+          "256x0",
+          "256x256",
+          "0x256"
+        ],
+        "printable_height": "261",
+        "nozzle_diameter": [
+          "0.4",
+          "0.4"
+        ],
+        "curr_bed_type": "Textured PEI Plate",
+        "print_settings_id": "0.08mm High Quality @BBL X2D",
+        "filament_settings_id": [
+          "Bambu PLA Basic @BBL X2D 0.4 nozzle"
+        ],
+        "filament_type": [
+          "PLA"
+        ],
+        "filament_colour": [
+          "#222427"
+        ],
+        "different_settings_to_system": [
+          "resolution;wall_generator;wall_loops",
+          "",
+          ""
+        ],
+        "extruder_nozzle_count": [
+          "1",
+          "1"
+        ],
+        "extruder_nozzle_diameter": [
+          "0.4",
+          "0.4"
+        ],
+        "extruder_nozzle_volume_type": [
+          "Standard",
+          "Standard"
+        ],
+        "extruder_nozzle_slot": [
+          "0",
+          "1"
+        ],
+        "wall_generator": "arachne",
+        "resolution": "0.006",
+        "support_top_z_distance": "0.08",
+        "wall_loops": "3",
+        "enable_support": "0",
+        "support_type": "tree(auto)",
+        "support_threshold_angle": "15",
+        "layer_height": "0.08",
+        "initial_layer_print_height": "0.2",
+        "sparse_infill_density": "15%",
+        "nozzle_temperature": [
+          "220",
+          "220",
+          "220",
+          "220",
+          "220",
+          "220"
+        ],
+        "nozzle_temperature_initial_layer": [
+          "220",
+          "220",
+          "220",
+          "220",
+          "220",
+          "220"
+        ],
+        "textured_plate_temp": [
+          "55"
+        ],
+        "textured_plate_temp_initial_layer": [
+          "55"
+        ]
+      },
+      "unsliced": true,
+      "readback": true,
+      "objects": 4,
+      "triangles": 198328,
+      "grams": 97.527,
+      "seconds": 31834,
+      "layers": 205,
+      "support_seconds": 0,
+      "warning": "",
+      "parts": {
+        "A01L": {
+          "stl_sha256": "f07c595ca89622cedbe9482ee654584cea0c9a9a4f09165934b79d9de2988fb3",
+          "z": {
+            "expected": 10.0,
+            "first": 0.2,
+            "last": 9.96,
+            "delta": 0.04,
+            "layers": 123,
+            "gaps": []
+          },
+          "warnings": [
+            "窄缝"
+          ]
+        },
+        "A01R": {
+          "stl_sha256": "db17ddd63095bfffb539cac8b869b08e3913c1a662f8036df5fb57d5e1aa1ff5",
+          "z": {
+            "expected": 10.0,
+            "first": 0.2,
+            "last": 9.96,
+            "delta": 0.04,
+            "layers": 123,
+            "gaps": []
+          },
+          "warnings": [
+            "窄缝"
+          ]
+        },
+        "B01L": {
+          "stl_sha256": "bd802323f23ef479883e0d41c665bf0885a8cf9767dea6e85f539bb8e89abc92",
+          "z": {
+            "expected": 16.5,
+            "first": 0.2,
+            "last": 16.52,
+            "delta": -0.02,
+            "layers": 205,
+            "gaps": []
+          },
+          "warnings": []
+        },
+        "B01R": {
+          "stl_sha256": "3f026ccc302803d7ef61bf66d328b31401ca254f01b19ad6b6a1039ea88973e3",
+          "z": {
+            "expected": 16.5,
+            "first": 0.2,
+            "last": 16.52,
+            "delta": -0.02,
+            "layers": 205,
+            "gaps": []
+          },
+          "warnings": []
+        }
+      }
+    },
+    "02_Black": {
+      "sha256": "4925b600c831a76f9b14dcbf4b7b8a882eec75f6406acf5cb925451adcfc6ab4",
+      "source_sha256": "e4795e95be792def2978abacba8d748de9c3052685e2a279e82c9562ed72ee90",
+      "max_coordinate_error_mm": 1.479e-05,
+      "preset": {
+        "printer_model": "Bambu Lab X2D",
+        "printer_settings_id": "Bambu Lab X2D 0.4 nozzle",
+        "printable_area": [
+          "0x0",
+          "256x0",
+          "256x256",
+          "0x256"
+        ],
+        "printable_height": "261",
+        "nozzle_diameter": [
+          "0.4",
+          "0.4"
+        ],
+        "curr_bed_type": "Textured PEI Plate",
+        "print_settings_id": "0.08mm High Quality @BBL X2D",
+        "filament_settings_id": [
+          "Bambu PLA Basic @BBL X2D 0.4 nozzle"
+        ],
+        "filament_type": [
+          "PLA"
+        ],
+        "filament_colour": [
+          "#1C222A"
+        ],
+        "different_settings_to_system": [
+          "resolution;wall_generator;wall_loops",
+          "",
+          ""
+        ],
+        "extruder_nozzle_count": [
+          "1",
+          "1"
+        ],
+        "extruder_nozzle_diameter": [
+          "0.4",
+          "0.4"
+        ],
+        "extruder_nozzle_volume_type": [
+          "Standard",
+          "Standard"
+        ],
+        "extruder_nozzle_slot": [
+          "0",
+          "1"
+        ],
+        "wall_generator": "arachne",
+        "resolution": "0.006",
+        "support_top_z_distance": "0.08",
+        "wall_loops": "3",
+        "enable_support": "0",
+        "support_type": "tree(auto)",
+        "support_threshold_angle": "15",
+        "layer_height": "0.08",
+        "initial_layer_print_height": "0.2",
+        "sparse_infill_density": "15%",
+        "nozzle_temperature": [
+          "220",
+          "220",
+          "220",
+          "220",
+          "220",
+          "220"
+        ],
+        "nozzle_temperature_initial_layer": [
+          "220",
+          "220",
+          "220",
+          "220",
+          "220",
+          "220"
+        ],
+        "textured_plate_temp": [
+          "55"
+        ],
+        "textured_plate_temp_initial_layer": [
+          "55"
+        ]
+      },
+      "unsliced": true,
+      "readback": true,
+      "objects": 6,
+      "triangles": 54292,
+      "grams": 63.347,
+      "seconds": 24689,
+      "layers": 777,
+      "support_seconds": 0,
+      "warning": "",
+      "parts": {
+        "A02L": {
+          "stl_sha256": "fa0323f9773429c303314c4ff7287ae3f93ca02d544a8d0ed1b339143164cf00",
+          "z": {
+            "expected": 11.4,
+            "first": 0.2,
+            "last": 11.4,
+            "delta": -0.0,
+            "layers": 141,
+            "gaps": []
+          },
+          "warnings": [
+            "悬垂"
+          ]
+        },
+        "A02R": {
+          "stl_sha256": "fa4bad01607a1fceae8a72e6023a6bb9a1466fa9b85a227e6a349fe37b351d26",
+          "z": {
+            "expected": 11.4,
+            "first": 0.2,
+            "last": 11.4,
+            "delta": -0.0,
+            "layers": 141,
+            "gaps": []
+          },
+          "warnings": [
+            "悬垂"
+          ]
+        },
+        "B02L": {
+          "stl_sha256": "80170563a5ad39ae137ee9c6cbff3d4eb59f55efcdcecd4ae1f4287d496675d2",
+          "z": {
+            "expected": 16.95,
+            "first": 0.2,
+            "last": 16.92,
+            "delta": 0.03,
+            "layers": 210,
+            "gaps": []
+          },
+          "warnings": [
+            "悬垂"
+          ]
+        },
+        "B02R": {
+          "stl_sha256": "a932194e56ab8822fa00e5e1bbf66931bc197374fff7b38bf1bf748d2ea9247c",
+          "z": {
+            "expected": 16.95,
+            "first": 0.2,
+            "last": 16.92,
+            "delta": 0.03,
+            "layers": 210,
+            "gaps": []
+          },
+          "warnings": [
+            "悬垂"
+          ]
+        },
+        "F02": {
+          "stl_sha256": "a6d567f635c7e32b51e0ec079382f60a1055b51d1f45a7c6ab8688e540307128",
+          "z": {
+            "expected": 15.77,
+            "first": 0.2,
+            "last": 15.8,
+            "delta": -0.03,
+            "layers": 196,
+            "gaps": []
+          },
+          "warnings": []
+        },
+        "S02": {
+          "stl_sha256": "204d5ab13adf2f3ea8bcf78c4778c395558b0850d54e3e2b1c254db4d80d5e65",
+          "z": {
+            "expected": 62.24,
+            "first": 0.2,
+            "last": 62.28,
+            "delta": -0.04,
+            "layers": 777,
+            "gaps": []
+          },
+          "warnings": []
+        }
+      }
+    },
+    "03_Black_Normal": {
+      "sha256": "5de644257a131c1eb7eb63be0fc24c562f9cd7655eec3c9c2fe95ed371fd2f34",
+      "source_sha256": "175639307f72e31194e1ce943e671dbe324409cd401db88f2c9274d9f14d531e",
+      "max_coordinate_error_mm": 1.505e-05,
+      "preset": {
+        "printer_model": "Bambu Lab X2D",
+        "printer_settings_id": "Bambu Lab X2D 0.4 nozzle",
+        "printable_area": [
+          "0x0",
+          "256x0",
+          "256x256",
+          "0x256"
+        ],
+        "printable_height": "261",
+        "nozzle_diameter": [
+          "0.4",
+          "0.4"
+        ],
+        "curr_bed_type": "Textured PEI Plate",
+        "print_settings_id": "0.08mm High Quality @BBL X2D",
+        "filament_settings_id": [
+          "Bambu PLA Basic @BBL X2D 0.4 nozzle"
+        ],
+        "filament_type": [
+          "PLA"
+        ],
+        "filament_colour": [
+          "#1C222A"
+        ],
+        "different_settings_to_system": [
+          "enable_support;resolution;support_type;wall_generator;wall_loops",
+          "",
+          ""
+        ],
+        "extruder_nozzle_count": [
+          "1",
+          "1"
+        ],
+        "extruder_nozzle_diameter": [
+          "0.4",
+          "0.4"
+        ],
+        "extruder_nozzle_volume_type": [
+          "Standard",
+          "Standard"
+        ],
+        "extruder_nozzle_slot": [
+          "0",
+          "1"
+        ],
+        "wall_generator": "arachne",
+        "resolution": "0.006",
+        "support_top_z_distance": "0.08",
+        "wall_loops": "3",
+        "enable_support": "1",
+        "support_type": "normal(auto)",
+        "support_threshold_angle": "15",
+        "layer_height": "0.08",
+        "initial_layer_print_height": "0.2",
+        "sparse_infill_density": "15%",
+        "nozzle_temperature": [
+          "220",
+          "220",
+          "220",
+          "220",
+          "220",
+          "220"
+        ],
+        "nozzle_temperature_initial_layer": [
+          "220",
+          "220",
+          "220",
+          "220",
+          "220",
+          "220"
+        ],
+        "textured_plate_temp": [
+          "55"
+        ],
+        "textured_plate_temp_initial_layer": [
+          "55"
+        ]
+      },
+      "unsliced": true,
+      "readback": true,
+      "objects": 5,
+      "triangles": 33300,
+      "grams": 185.176,
+      "seconds": 60075,
+      "layers": 991,
+      "support_seconds": 8084.84,
+      "warning": "",
+      "parts": {
+        "E01": {
+          "stl_sha256": "49c5a2ea83dda75f7187ffedbad983f222aadd55eb0004edbcd9f8023b38415d",
+          "z": {
+            "expected": 43.56,
+            "first": 0.2,
+            "last": 43.56,
+            "delta": 0.0,
+            "layers": 543,
+            "gaps": []
+          },
+          "warnings": [
+            "悬垂",
+            "桥接"
+          ]
+        },
+        "J01R": {
+          "stl_sha256": "1eabf5a6981b3da341a5bec197b398c3950400df7d5f11ef73727b4f1cb944ec",
+          "z": {
+            "expected": 28.705,
+            "first": 0.2,
+            "last": 28.68,
+            "delta": 0.025,
+            "layers": 357,
+            "gaps": []
+          },
+          "warnings": [
+            "尖边",
+            "悬垂"
+          ]
+        },
+        "K01R": {
+          "stl_sha256": "1c257df053f9eb5410b5e1996e8d88e709976dbe40ba65c42f55309befb3393d",
+          "z": {
+            "expected": 11.1,
+            "first": 0.2,
+            "last": 11.08,
+            "delta": 0.02,
+            "layers": 137,
+            "gaps": []
+          },
+          "warnings": [
+            "悬垂"
+          ]
+        },
+        "K02": {
+          "stl_sha256": "097de237b2c3b97df332594139cdb39889367da8302a2f331ff6bfdb95dc4a2a",
+          "z": {
+            "expected": 52.68,
+            "first": 0.2,
+            "last": 52.68,
+            "delta": 0.0,
+            "layers": 657,
+            "gaps": []
+          },
+          "warnings": [
+            "悬垂"
+          ]
+        },
+        "L06R": {
+          "stl_sha256": "6d34dcc6dcc60925b99fa142ce23ba9ebf5db2847a2ab7374e0692e8c70135b6",
+          "z": {
+            "expected": 19.52,
+            "first": 0.2,
+            "last": 19.56,
+            "delta": -0.04,
+            "layers": 243,
+            "gaps": []
+          },
+          "warnings": [
+            "悬垂",
+            "窄缝"
+          ]
+        }
+      }
+    },
+    "04_Black_Normal": {
+      "sha256": "de825e5b2cf40aba6cab97506f555dab221ddd00c46c211f73c03e3886e5a911",
+      "source_sha256": "35f2acce7b505be7e369c588f1b0a336de4e56bb38380e3aef4ee98a18b1be28",
+      "max_coordinate_error_mm": 1.538e-05,
+      "preset": {
+        "printer_model": "Bambu Lab X2D",
+        "printer_settings_id": "Bambu Lab X2D 0.4 nozzle",
+        "printable_area": [
+          "0x0",
+          "256x0",
+          "256x256",
+          "0x256"
+        ],
+        "printable_height": "261",
+        "nozzle_diameter": [
+          "0.4",
+          "0.4"
+        ],
+        "curr_bed_type": "Textured PEI Plate",
+        "print_settings_id": "0.08mm High Quality @BBL X2D",
+        "filament_settings_id": [
+          "Bambu PLA Basic @BBL X2D 0.4 nozzle"
+        ],
+        "filament_type": [
+          "PLA"
+        ],
+        "filament_colour": [
+          "#1C222A"
+        ],
+        "different_settings_to_system": [
+          "enable_support;resolution;support_type;wall_generator;wall_loops",
+          "",
+          ""
+        ],
+        "extruder_nozzle_count": [
+          "1",
+          "1"
+        ],
+        "extruder_nozzle_diameter": [
+          "0.4",
+          "0.4"
+        ],
+        "extruder_nozzle_volume_type": [
+          "Standard",
+          "Standard"
+        ],
+        "extruder_nozzle_slot": [
+          "0",
+          "1"
+        ],
+        "wall_generator": "arachne",
+        "resolution": "0.006",
+        "support_top_z_distance": "0.08",
+        "wall_loops": "3",
+        "enable_support": "1",
+        "support_type": "normal(auto)",
+        "support_threshold_angle": "15",
+        "layer_height": "0.08",
+        "initial_layer_print_height": "0.2",
+        "sparse_infill_density": "15%",
+        "nozzle_temperature": [
+          "220",
+          "220",
+          "220",
+          "220",
+          "220",
+          "220"
+        ],
+        "nozzle_temperature_initial_layer": [
+          "220",
+          "220",
+          "220",
+          "220",
+          "220",
+          "220"
+        ],
+        "textured_plate_temp": [
+          "55"
+        ],
+        "textured_plate_temp_initial_layer": [
+          "55"
+        ]
+      },
+      "unsliced": true,
+      "readback": true,
+      "objects": 10,
+      "triangles": 62234,
+      "grams": 132.165,
+      "seconds": 42013,
+      "layers": 462,
+      "support_seconds": 7552.75,
+      "warning": "",
+      "parts": {
+        "D10L": {
+          "stl_sha256": "494b6d9101136a2b4569282441eee308d61458a5527d09f97c0bda1acf431b18",
+          "z": {
+            "expected": 11.07,
+            "first": 0.2,
+            "last": 11.08,
+            "delta": -0.01,
+            "layers": 137,
+            "gaps": []
+          },
+          "warnings": [
+            "悬垂"
+          ]
+        },
+        "D10R": {
+          "stl_sha256": "5de90a001a3822d6b2f4ca1ffcf524f9097f1470d58dfcec483254cf8172239f",
+          "z": {
+            "expected": 17.35,
+            "first": 0.2,
+            "last": 17.32,
+            "delta": 0.03,
+            "layers": 215,
+            "gaps": []
+          },
+          "warnings": [
+            "悬垂",
+            "窄缝"
+          ]
+        },
+        "E02R": {
+          "stl_sha256": "a28ebb8ffc85a0bf45645ddf2d2f1792e151837a6d2d25f6d8549b82659da9ee",
+          "z": {
+            "expected": 10.47,
+            "first": 0.2,
+            "last": 10.44,
+            "delta": 0.03,
+            "layers": 129,
+            "gaps": []
+          },
+          "warnings": [
+            "尖边"
+          ]
+        },
+        "G04L": {
+          "stl_sha256": "85461eb9c8c65d66cf40fddd6f9f520ddd94df1c8d8c3ba48e75bf1220e64d47",
+          "z": {
+            "expected": 25.627,
+            "first": 0.2,
+            "last": 25.64,
+            "delta": -0.013,
+            "layers": 319,
+            "gaps": []
+          },
+          "warnings": [
+            "悬垂"
+          ]
+        },
+        "G04R": {
+          "stl_sha256": "78ee5facf75ed33154d56efdcf3336161e959564b9d92ced6ac679ed96593d55",
+          "z": {
+            "expected": 25.627,
+            "first": 0.2,
+            "last": 25.64,
+            "delta": -0.013,
+            "layers": 319,
+            "gaps": []
+          },
+          "warnings": [
+            "悬垂"
+          ]
+        },
+        "H04L": {
+          "stl_sha256": "84dcc223c27cff1b27c31bae46043e55ad444697e580005875be5cae84eaddab",
+          "z": {
+            "expected": 4.44,
+            "first": 0.2,
+            "last": 4.44,
+            "delta": 0.0,
+            "layers": 54,
+            "gaps": []
+          },
+          "warnings": [
+            "悬垂"
+          ]
+        },
+        "H04R": {
+          "stl_sha256": "cd33f2a0c91f96ce20d274d516fd054839e80c4526be33d4c6335b66832be8c7",
+          "z": {
+            "expected": 4.44,
+            "first": 0.2,
+            "last": 4.44,
+            "delta": 0.0,
+            "layers": 54,
+            "gaps": []
+          },
+          "warnings": [
+            "悬垂"
+          ]
+        },
+        "J01L": {
+          "stl_sha256": "af3a16ad94965b66e1c5f308ec17ad2a2893fdaf8b554b9b39c21cdaefb22f6d",
+          "z": {
+            "expected": 28.705,
+            "first": 0.2,
+            "last": 28.68,
+            "delta": 0.025,
+            "layers": 357,
+            "gaps": []
+          },
+          "warnings": [
+            "尖边",
+            "悬垂"
+          ]
+        },
+        "K01L": {
+          "stl_sha256": "f902fe46034707433bd65805ede50d8d418b5605a5d8da43d04b67b979a71818",
+          "z": {
+            "expected": 11.1,
+            "first": 0.2,
+            "last": 11.08,
+            "delta": 0.02,
+            "layers": 137,
+            "gaps": []
+          },
+          "warnings": [
+            "悬垂"
+          ]
+        },
+        "L04": {
+          "stl_sha256": "35551ef7c1c4d9894fb9adbad47b11eee0251a5dad36405a952300e1a089d16a",
+          "z": {
+            "expected": 19.475,
+            "first": 0.2,
+            "last": 19.4,
+            "delta": 0.075,
+            "layers": 241,
+            "gaps": []
+          },
+          "warnings": [
+            "尖边",
+            "悬垂"
+          ]
+        }
+      }
+    },
+    "05_Black_Normal": {
+      "sha256": "b45cec8dcff037f9f242ce4e67e769f583abdc68e77d07def64eb90578dc02df",
+      "source_sha256": "c1a9781fcf5eeea8977b8f954d3f930b880b89c2f4852721d308751ed706fb7f",
+      "max_coordinate_error_mm": 1.526e-05,
+      "preset": {
+        "printer_model": "Bambu Lab X2D",
+        "printer_settings_id": "Bambu Lab X2D 0.4 nozzle",
+        "printable_area": [
+          "0x0",
+          "256x0",
+          "256x256",
+          "0x256"
+        ],
+        "printable_height": "261",
+        "nozzle_diameter": [
+          "0.4",
+          "0.4"
+        ],
+        "curr_bed_type": "Textured PEI Plate",
+        "print_settings_id": "0.08mm High Quality @BBL X2D",
+        "filament_settings_id": [
+          "Bambu PLA Basic @BBL X2D 0.4 nozzle"
+        ],
+        "filament_type": [
+          "PLA"
+        ],
+        "filament_colour": [
+          "#1C222A"
+        ],
+        "different_settings_to_system": [
+          "enable_support;resolution;support_type;wall_generator;wall_loops",
+          "",
+          ""
+        ],
+        "extruder_nozzle_count": [
+          "1",
+          "1"
+        ],
+        "extruder_nozzle_diameter": [
+          "0.4",
+          "0.4"
+        ],
+        "extruder_nozzle_volume_type": [
+          "Standard",
+          "Standard"
+        ],
+        "extruder_nozzle_slot": [
+          "0",
+          "1"
+        ],
+        "wall_generator": "arachne",
+        "resolution": "0.006",
+        "support_top_z_distance": "0.08",
+        "wall_loops": "3",
+        "enable_support": "1",
+        "support_type": "normal(auto)",
+        "support_threshold_angle": "15",
+        "layer_height": "0.08",
+        "initial_layer_print_height": "0.2",
+        "sparse_infill_density": "15%",
+        "nozzle_temperature": [
+          "220",
+          "220",
+          "220",
+          "220",
+          "220",
+          "220"
+        ],
+        "nozzle_temperature_initial_layer": [
+          "220",
+          "220",
+          "220",
+          "220",
+          "220",
+          "220"
+        ],
+        "textured_plate_temp": [
+          "55"
+        ],
+        "textured_plate_temp_initial_layer": [
+          "55"
+        ]
+      },
+      "unsliced": true,
+      "readback": true,
+      "objects": 9,
+      "triangles": 30938,
+      "grams": 72.595,
+      "seconds": 25003,
+      "layers": 856,
+      "support_seconds": 1667.21,
+      "warning": "",
+      "parts": {
+        "C07": {
+          "stl_sha256": "7229fcf8661fbbe173edd8785ecf773924f6f0e1b8d7254794cbef8f5375aded",
+          "z": {
+            "expected": 45.998,
+            "first": 0.2,
+            "last": 45.96,
+            "delta": 0.038,
+            "layers": 573,
+            "gaps": []
+          },
+          "warnings": [
+            "悬垂",
+            "桥接"
+          ]
+        },
+        "E02L": {
+          "stl_sha256": "9cf3585936ee6f93c139763fc78870d01ff8d517633c296d8ecb431cfa60c017",
+          "z": {
+            "expected": 10.47,
+            "first": 0.2,
+            "last": 10.44,
+            "delta": 0.03,
+            "layers": 129,
+            "gaps": []
+          },
+          "warnings": [
+            "尖边"
+          ]
+        },
+        "G01": {
+          "stl_sha256": "2f948cee331c3636943835b38a68e95368d07844f868bc3ea3b74461e6cae748",
+          "z": {
+            "expected": 24.04,
+            "first": 0.2,
+            "last": 24.04,
+            "delta": 0.0,
+            "layers": 299,
+            "gaps": []
+          },
+          "warnings": [
+            "悬垂"
+          ]
+        },
+        "H03": {
+          "stl_sha256": "ed9ea216fb740db384c00fa5a2632939d2910e3ffaf99fb765fbe614d6d7d389",
+          "z": {
+            "expected": 25.054,
+            "first": 0.2,
+            "last": 25.0,
+            "delta": 0.054,
+            "layers": 311,
+            "gaps": []
+          },
+          "warnings": [
+            "尖边",
+            "悬垂",
+            "窄缝"
+          ]
+        },
+        "H07": {
+          "stl_sha256": "594717c767038d4b05be84ad754b04d95a5fa1e22d1b5402ae8ad838094d9b44",
+          "z": {
+            "expected": 11.7,
+            "first": 0.2,
+            "last": 11.72,
+            "delta": -0.02,
+            "layers": 145,
+            "gaps": []
+          },
+          "warnings": [
+            "桥接",
+            "细孔"
+          ]
+        },
+        "J06": {
+          "stl_sha256": "b153af3816cadd2b3dcef543d0264d9f5cb6d3c5434897b0411fb910a977d8e0",
+          "z": {
+            "expected": 9.7,
+            "first": 0.2,
+            "last": 9.72,
+            "delta": -0.02,
+            "layers": 120,
+            "gaps": []
+          },
+          "warnings": []
+        },
+        "L06L": {
+          "stl_sha256": "4afed950a7881351c99c652398e5ce358f2f9aa39f0c285757291b67e6004359",
+          "z": {
+            "expected": 19.52,
+            "first": 0.2,
+            "last": 19.56,
+            "delta": -0.04,
+            "layers": 243,
+            "gaps": []
+          },
+          "warnings": [
+            "悬垂",
+            "窄缝"
+          ]
+        },
+        "S03L": {
+          "stl_sha256": "b6c94525b0a63d9384b034e8ed2fd5349552a5d477b59b113c779a0236c73a1b",
+          "z": {
+            "expected": 10.86,
+            "first": 0.2,
+            "last": 10.84,
+            "delta": 0.02,
+            "layers": 134,
+            "gaps": []
+          },
+          "warnings": [
+            "悬垂"
+          ]
+        },
+        "S03R": {
+          "stl_sha256": "0d27027b1f6321a7b84c86b1d6d3d1e46c30728233335562962a67ff0e4dfdd7",
+          "z": {
+            "expected": 10.86,
+            "first": 0.2,
+            "last": 10.84,
+            "delta": 0.02,
+            "layers": 134,
+            "gaps": []
+          },
+          "warnings": [
+            "悬垂"
+          ]
+        }
+      }
+    },
+    "06_Graphite": {
+      "sha256": "4eeb040dd03ce092cfd8a0bf0cedde21d82a2703341a5f234de2d363aaad797c",
+      "source_sha256": "eac9fc343357b61c76e2af7254f869650ccaecb6278fbc7ce61e1c96d3b36b38",
+      "max_coordinate_error_mm": 1.551e-05,
+      "preset": {
+        "printer_model": "Bambu Lab X2D",
+        "printer_settings_id": "Bambu Lab X2D 0.4 nozzle",
+        "printable_area": [
+          "0x0",
+          "256x0",
+          "256x256",
+          "0x256"
+        ],
+        "printable_height": "261",
+        "nozzle_diameter": [
+          "0.4",
+          "0.4"
+        ],
+        "curr_bed_type": "Textured PEI Plate",
+        "print_settings_id": "0.08mm High Quality @BBL X2D",
+        "filament_settings_id": [
+          "Bambu PLA Basic @BBL X2D 0.4 nozzle"
+        ],
+        "filament_type": [
+          "PLA"
+        ],
+        "filament_colour": [
+          "#505664"
+        ],
+        "different_settings_to_system": [
+          "resolution;wall_generator;wall_loops",
+          "",
+          ""
+        ],
+        "extruder_nozzle_count": [
+          "1",
+          "1"
+        ],
+        "extruder_nozzle_diameter": [
+          "0.4",
+          "0.4"
+        ],
+        "extruder_nozzle_volume_type": [
+          "Standard",
+          "Standard"
+        ],
+        "extruder_nozzle_slot": [
+          "0",
+          "1"
+        ],
+        "wall_generator": "arachne",
+        "resolution": "0.006",
+        "support_top_z_distance": "0.08",
+        "wall_loops": "3",
+        "enable_support": "0",
+        "support_type": "tree(auto)",
+        "support_threshold_angle": "15",
+        "layer_height": "0.08",
+        "initial_layer_print_height": "0.2",
+        "sparse_infill_density": "15%",
+        "nozzle_temperature": [
+          "220",
+          "220",
+          "220",
+          "220",
+          "220",
+          "220"
+        ],
+        "nozzle_temperature_initial_layer": [
+          "220",
+          "220",
+          "220",
+          "220",
+          "220",
+          "220"
+        ],
+        "textured_plate_temp": [
+          "55"
+        ],
+        "textured_plate_temp_initial_layer": [
+          "55"
+        ]
+      },
+      "unsliced": true,
+      "readback": true,
+      "objects": 18,
+      "triangles": 32572,
+      "grams": 23.143,
+      "seconds": 11663,
+      "layers": 502,
+      "support_seconds": 0,
+      "warning": "",
+      "parts": {
+        "A04L": {
+          "stl_sha256": "5dca8c091cb7bb6cd8e8f0545c788152edc8492117ec519da7b2bd94393adfc6",
+          "z": {
+            "expected": 4.4,
+            "first": 0.2,
+            "last": 4.44,
+            "delta": -0.04,
+            "layers": 54,
+            "gaps": []
+          },
+          "warnings": []
+        },
+        "A04R": {
+          "stl_sha256": "7d1bf427c55678687bdf168f92ccb9443f478cfdf6ff990d5a27f89a6a505d7e",
+          "z": {
+            "expected": 4.4,
+            "first": 0.2,
+            "last": 4.44,
+            "delta": -0.04,
+            "layers": 54,
+            "gaps": []
+          },
+          "warnings": []
+        },
+        "A12": {
+          "stl_sha256": "a3e3a724f10f945c2bafd23a0611db5892df35e281e7fb413524d5cd3a890fc9",
+          "z": {
+            "expected": 2.1,
+            "first": 0.2,
+            "last": 2.12,
+            "delta": -0.02,
+            "layers": 25,
+            "gaps": []
+          },
+          "warnings": []
+        },
+        "B03L": {
+          "stl_sha256": "42c3abf2e10720147cfeff0338ca5caa97e4f924b097547c40ec00ceda2dd1d2",
+          "z": {
+            "expected": 3.0,
+            "first": 0.2,
+            "last": 3.0,
+            "delta": 0.0,
+            "layers": 36,
+            "gaps": []
+          },
+          "warnings": []
+        },
+        "B04L": {
+          "stl_sha256": "f882be7d3c44e4a0c89f55a34e5b5df6da245472dd9ab301048676b286c37ab6",
+          "z": {
+            "expected": 3.05,
+            "first": 0.2,
+            "last": 3.08,
+            "delta": -0.03,
+            "layers": 37,
+            "gaps": []
+          },
+          "warnings": []
+        },
+        "B04R": {
+          "stl_sha256": "c7f436425053ff10aafdcc945d5e395ac8e9624a0c8c91ec3185f56423acd916",
+          "z": {
+            "expected": 3.85,
+            "first": 0.2,
+            "last": 3.88,
+            "delta": -0.03,
+            "layers": 47,
+            "gaps": []
+          },
+          "warnings": []
+        },
+        "B12": {
+          "stl_sha256": "a3e3a724f10f945c2bafd23a0611db5892df35e281e7fb413524d5cd3a890fc9",
+          "z": {
+            "expected": 2.1,
+            "first": 0.2,
+            "last": 2.12,
+            "delta": -0.02,
+            "layers": 25,
+            "gaps": []
+          },
+          "warnings": []
+        },
+        "C02": {
+          "stl_sha256": "dff4529a0873eb6fdca8a2f9cda506acdcf44bb8579c5e048ed207ec65ddaa30",
+          "z": {
+            "expected": 40.3,
+            "first": 0.2,
+            "last": 40.28,
+            "delta": 0.02,
+            "layers": 502,
+            "gaps": []
+          },
+          "warnings": []
+        },
+        "C06": {
+          "stl_sha256": "20c505f7f978ba9bcca5f50e7dd502a82032b4a113de3fa459274f201651ed71",
+          "z": {
+            "expected": 2.86,
+            "first": 0.2,
+            "last": 2.84,
+            "delta": 0.02,
+            "layers": 34,
+            "gaps": []
+          },
+          "warnings": [
+            "窄缝",
+            "细孔"
+          ]
+        },
+        "C12": {
+          "stl_sha256": "a3e3a724f10f945c2bafd23a0611db5892df35e281e7fb413524d5cd3a890fc9",
+          "z": {
+            "expected": 2.1,
+            "first": 0.2,
+            "last": 2.12,
+            "delta": -0.02,
+            "layers": 25,
+            "gaps": []
+          },
+          "warnings": []
+        },
+        "D06": {
+          "stl_sha256": "ab13544d50c4d2a1e6ab3e2804b063343a623ff9a092e9ceb76e02c680ea031a",
+          "z": {
+            "expected": 8.0,
+            "first": 0.2,
+            "last": 7.96,
+            "delta": 0.04,
+            "layers": 98,
+            "gaps": []
+          },
+          "warnings": []
+        },
+        "D07": {
+          "stl_sha256": "70d24681cc4ec0e35c05e333f897144fd3d4fbe7298cc7d50d69cc9401ce65f4",
+          "z": {
+            "expected": 8.0,
+            "first": 0.2,
+            "last": 7.96,
+            "delta": 0.04,
+            "layers": 98,
+            "gaps": []
+          },
+          "warnings": []
+        },
+        "D09": {
+          "stl_sha256": "e9a10e236db505fc5d83db2ef951c78027817f593c1d615e159b9b4a040bee80",
+          "z": {
+            "expected": 2.1,
+            "first": 0.2,
+            "last": 2.12,
+            "delta": -0.02,
+            "layers": 25,
+            "gaps": []
+          },
+          "warnings": []
+        },
+        "E12": {
+          "stl_sha256": "3d378ed6aae9ad956a02124cb55282bbbbb2c84aebbe87313b11f1801f2aef02",
+          "z": {
+            "expected": 2.1,
+            "first": 0.2,
+            "last": 2.12,
+            "delta": -0.02,
+            "layers": 25,
+            "gaps": []
+          },
+          "warnings": []
+        },
+        "E22": {
+          "stl_sha256": "a3e3a724f10f945c2bafd23a0611db5892df35e281e7fb413524d5cd3a890fc9",
+          "z": {
+            "expected": 2.1,
+            "first": 0.2,
+            "last": 2.12,
+            "delta": -0.02,
+            "layers": 25,
+            "gaps": []
+          },
+          "warnings": []
+        },
+        "E32": {
+          "stl_sha256": "a3e3a724f10f945c2bafd23a0611db5892df35e281e7fb413524d5cd3a890fc9",
+          "z": {
+            "expected": 2.1,
+            "first": 0.2,
+            "last": 2.12,
+            "delta": -0.02,
+            "layers": 25,
+            "gaps": []
+          },
+          "warnings": []
+        },
+        "E42": {
+          "stl_sha256": "a3e3a724f10f945c2bafd23a0611db5892df35e281e7fb413524d5cd3a890fc9",
+          "z": {
+            "expected": 2.1,
+            "first": 0.2,
+            "last": 2.12,
+            "delta": -0.02,
+            "layers": 25,
+            "gaps": []
+          },
+          "warnings": []
+        },
+        "S12": {
+          "stl_sha256": "a3e3a724f10f945c2bafd23a0611db5892df35e281e7fb413524d5cd3a890fc9",
+          "z": {
+            "expected": 2.1,
+            "first": 0.2,
+            "last": 2.12,
+            "delta": -0.02,
+            "layers": 25,
+            "gaps": []
+          },
+          "warnings": []
+        }
+      }
+    },
+    "07_Graphite_Normal": {
+      "sha256": "6be0c7eda7a4e1911f1117bb65d5f0b48ecfcc64a4720e25ce23c157435dc7a0",
+      "source_sha256": "2f26b6c1f75ef9aae31db01fff414273b19dbb9429190e61112f06606b5aef04",
+      "max_coordinate_error_mm": 1.574e-05,
+      "preset": {
+        "printer_model": "Bambu Lab X2D",
+        "printer_settings_id": "Bambu Lab X2D 0.4 nozzle",
+        "printable_area": [
+          "0x0",
+          "256x0",
+          "256x256",
+          "0x256"
+        ],
+        "printable_height": "261",
+        "nozzle_diameter": [
+          "0.4",
+          "0.4"
+        ],
+        "curr_bed_type": "Textured PEI Plate",
+        "print_settings_id": "0.08mm High Quality @BBL X2D",
+        "filament_settings_id": [
+          "Bambu PLA Basic @BBL X2D 0.4 nozzle"
+        ],
+        "filament_type": [
+          "PLA"
+        ],
+        "filament_colour": [
+          "#505664"
+        ],
+        "different_settings_to_system": [
+          "enable_support;resolution;support_type;wall_generator;wall_loops",
+          "",
+          ""
+        ],
+        "extruder_nozzle_count": [
+          "1",
+          "1"
+        ],
+        "extruder_nozzle_diameter": [
+          "0.4",
+          "0.4"
+        ],
+        "extruder_nozzle_volume_type": [
+          "Standard",
+          "Standard"
+        ],
+        "extruder_nozzle_slot": [
+          "0",
+          "1"
+        ],
+        "wall_generator": "arachne",
+        "resolution": "0.006",
+        "support_top_z_distance": "0.08",
+        "wall_loops": "3",
+        "enable_support": "1",
+        "support_type": "normal(auto)",
+        "support_threshold_angle": "15",
+        "layer_height": "0.08",
+        "initial_layer_print_height": "0.2",
+        "sparse_infill_density": "15%",
+        "nozzle_temperature": [
+          "220",
+          "220",
+          "220",
+          "220",
+          "220",
+          "220"
+        ],
+        "nozzle_temperature_initial_layer": [
+          "220",
+          "220",
+          "220",
+          "220",
+          "220",
+          "220"
+        ],
+        "textured_plate_temp": [
+          "55"
+        ],
+        "textured_plate_temp_initial_layer": [
+          "55"
+        ]
+      },
+      "unsliced": true,
+      "readback": true,
+      "objects": 7,
+      "triangles": 31180,
+      "grams": 91.725,
+      "seconds": 38280,
+      "layers": 943,
+      "support_seconds": 2729.66,
+      "warning": "",
+      "parts": {
+        "C05": {
+          "stl_sha256": "76aa7321c6de72b5321a1fac22cdc5f9238d586a7a7f0b805f1f936acc6e686b",
+          "z": {
+            "expected": 11.9,
+            "first": 0.2,
+            "last": 11.88,
+            "delta": 0.02,
+            "layers": 147,
+            "gaps": []
+          },
+          "warnings": [
+            "悬垂",
+            "窄缝"
+          ]
+        },
+        "D04L": {
+          "stl_sha256": "133240f22607fa061feaa3ceb2a7fcfa7dde54ac31b13d4fcac3b553704c8c95",
+          "z": {
+            "expected": 15.02,
+            "first": 0.2,
+            "last": 15.0,
+            "delta": 0.02,
+            "layers": 186,
+            "gaps": []
+          },
+          "warnings": [
+            "悬垂",
+            "桥接"
+          ]
+        },
+        "D04R": {
+          "stl_sha256": "fe97a00999133f5078573dfc2d4be518dc921756f8e5e723d056438ea16c783d",
+          "z": {
+            "expected": 15.02,
+            "first": 0.2,
+            "last": 15.0,
+            "delta": 0.02,
+            "layers": 186,
+            "gaps": []
+          },
+          "warnings": [
+            "悬垂",
+            "桥接"
+          ]
+        },
+        "F01": {
+          "stl_sha256": "5f35155fa81df90c4c78a0418b1297262a9e6fd7ae25ef88a2746716966744f6",
+          "z": {
+            "expected": 40.0,
+            "first": 0.2,
+            "last": 40.04,
+            "delta": -0.04,
+            "layers": 499,
+            "gaps": []
+          },
+          "warnings": [
+            "悬垂"
+          ]
+        },
+        "F04": {
+          "stl_sha256": "e56d30f90f88a25ed4fd4c0edfd694ac8a6f480b54c2c1dd6f86b78099808a38",
+          "z": {
+            "expected": 44.0,
+            "first": 0.2,
+            "last": 44.04,
+            "delta": -0.04,
+            "layers": 549,
+            "gaps": []
+          },
+          "warnings": [
+            "悬垂",
+            "桥接",
+            "窄缝"
+          ]
+        },
+        "L01": {
+          "stl_sha256": "c2e225bc9eda3b78c98c4b135c61bb8fddbe2e3666319f81f576013647d9d258",
+          "z": {
+            "expected": 27.76,
+            "first": 0.2,
+            "last": 27.8,
+            "delta": -0.04,
+            "layers": 346,
+            "gaps": []
+          },
+          "warnings": [
+            "悬垂"
+          ]
+        },
+        "L02": {
+          "stl_sha256": "f5cb13114a1b3404a50a52cff62accb4900c2eeb9565573668fd75c1576895fd",
+          "z": {
+            "expected": 25.52,
+            "first": 0.2,
+            "last": 25.48,
+            "delta": 0.04,
+            "layers": 317,
+            "gaps": []
+          },
+          "warnings": [
+            "悬垂",
+            "桥接",
+            "窄缝"
+          ]
+        }
+      }
+    },
+    "08_Silver": {
+      "sha256": "1a05ad650c594af41e937e0bc1747f2bc896297e9deb572e97cba9f19bedf08f",
+      "source_sha256": "c55a1a255dae071734bef147d70ba55899932cd52ca0518205399ca2c4a8cfc7",
+      "max_coordinate_error_mm": 1.576e-05,
+      "preset": {
+        "printer_model": "Bambu Lab X2D",
+        "printer_settings_id": "Bambu Lab X2D 0.4 nozzle",
+        "printable_area": [
+          "0x0",
+          "256x0",
+          "256x256",
+          "0x256"
+        ],
+        "printable_height": "261",
+        "nozzle_diameter": [
+          "0.4",
+          "0.4"
+        ],
+        "curr_bed_type": "Textured PEI Plate",
+        "print_settings_id": "0.08mm High Quality @BBL X2D",
+        "filament_settings_id": [
+          "Bambu PLA Basic @BBL X2D 0.4 nozzle"
+        ],
+        "filament_type": [
+          "PLA"
+        ],
+        "filament_colour": [
+          "#AEB6C0"
+        ],
+        "different_settings_to_system": [
+          "resolution;wall_generator;wall_loops",
+          "",
+          ""
+        ],
+        "extruder_nozzle_count": [
+          "1",
+          "1"
+        ],
+        "extruder_nozzle_diameter": [
+          "0.4",
+          "0.4"
+        ],
+        "extruder_nozzle_volume_type": [
+          "Standard",
+          "Standard"
+        ],
+        "extruder_nozzle_slot": [
+          "0",
+          "1"
+        ],
+        "wall_generator": "arachne",
+        "resolution": "0.006",
+        "support_top_z_distance": "0.08",
+        "wall_loops": "3",
+        "enable_support": "0",
+        "support_type": "tree(auto)",
+        "support_threshold_angle": "15",
+        "layer_height": "0.08",
+        "initial_layer_print_height": "0.2",
+        "sparse_infill_density": "15%",
+        "nozzle_temperature": [
+          "220",
+          "220",
+          "220",
+          "220",
+          "220",
+          "220"
+        ],
+        "nozzle_temperature_initial_layer": [
+          "220",
+          "220",
+          "220",
+          "220",
+          "220",
+          "220"
+        ],
+        "textured_plate_temp": [
+          "55"
+        ],
+        "textured_plate_temp_initial_layer": [
+          "55"
+        ]
+      },
+      "unsliced": true,
+      "readback": true,
+      "objects": 15,
+      "triangles": 71216,
+      "grams": 39.449,
+      "seconds": 24682,
+      "layers": 1019,
+      "support_seconds": 0,
+      "warning": "",
+      "parts": {
+        "A03L": {
+          "stl_sha256": "d1d3d4125ac7825ca26d1e54955e8eb41ff198fea19dfa86a590dbfa75b719fb",
+          "z": {
+            "expected": 2.2,
+            "first": 0.2,
+            "last": 2.2,
+            "delta": 0.0,
+            "layers": 26,
+            "gaps": []
+          },
+          "warnings": [
+            "窄缝"
+          ]
+        },
+        "A03R": {
+          "stl_sha256": "57fd8bd89cdbab32b4944bf7d0301d972e16636cebef1979646b2b5def8fa1dc",
+          "z": {
+            "expected": 2.2,
+            "first": 0.2,
+            "last": 2.2,
+            "delta": 0.0,
+            "layers": 26,
+            "gaps": []
+          },
+          "warnings": [
+            "窄缝"
+          ]
+        },
+        "A11": {
+          "stl_sha256": "0b7dd756e36a3df047005fe41483b54652ad695e0436ac8c657c793edec4d92c",
+          "z": {
+            "expected": 60.95,
+            "first": 0.2,
+            "last": 60.92,
+            "delta": 0.03,
+            "layers": 760,
+            "gaps": []
+          },
+          "warnings": [
+            "悬垂"
+          ]
+        },
+        "B03R": {
+          "stl_sha256": "854a45da88477ef7f2b2a7194753929a048fbeb6f989ceb3e1227b7602b8d8ff",
+          "z": {
+            "expected": 2.2,
+            "first": 0.2,
+            "last": 2.2,
+            "delta": 0.0,
+            "layers": 26,
+            "gaps": []
+          },
+          "warnings": []
+        },
+        "B11": {
+          "stl_sha256": "c5a736cb0f2f1af1b57115dc7f34f60b7fb149d14815549a726bdeb55fb874b3",
+          "z": {
+            "expected": 68.95,
+            "first": 0.2,
+            "last": 68.92,
+            "delta": 0.03,
+            "layers": 860,
+            "gaps": []
+          },
+          "warnings": [
+            "悬垂"
+          ]
+        },
+        "C11": {
+          "stl_sha256": "231336ef599c592ae2030bbae871b375138368ce45ce9134113bb17d64ae7624",
+          "z": {
+            "expected": 69.25,
+            "first": 0.2,
+            "last": 69.24,
+            "delta": 0.01,
+            "layers": 864,
+            "gaps": []
+          },
+          "warnings": [
+            "悬垂"
+          ]
+        },
+        "D08": {
+          "stl_sha256": "171506bf3d1174fac90002f49055eac284d34eb4d76b1e5ff392d841078b6bfc",
+          "z": {
+            "expected": 51.95,
+            "first": 0.2,
+            "last": 51.96,
+            "delta": -0.01,
+            "layers": 648,
+            "gaps": []
+          },
+          "warnings": [
+            "悬垂"
+          ]
+        },
+        "E11": {
+          "stl_sha256": "cd37eff5bf4e5510e8a8dc0f1a94c7223cf9ee54a83a4d83f385e4e0d85c111a",
+          "z": {
+            "expected": 60.75,
+            "first": 0.2,
+            "last": 60.76,
+            "delta": -0.01,
+            "layers": 758,
+            "gaps": []
+          },
+          "warnings": [
+            "悬垂"
+          ]
+        },
+        "E21": {
+          "stl_sha256": "6110e0481f05029e4862cda89c7d1a800e9356eddcab379f88c98a2272c5ca09",
+          "z": {
+            "expected": 60.75,
+            "first": 0.2,
+            "last": 60.76,
+            "delta": -0.01,
+            "layers": 758,
+            "gaps": []
+          },
+          "warnings": [
+            "悬垂"
+          ]
+        },
+        "E31": {
+          "stl_sha256": "6110e0481f05029e4862cda89c7d1a800e9356eddcab379f88c98a2272c5ca09",
+          "z": {
+            "expected": 60.75,
+            "first": 0.2,
+            "last": 60.76,
+            "delta": -0.01,
+            "layers": 758,
+            "gaps": []
+          },
+          "warnings": [
+            "悬垂"
+          ]
+        },
+        "E41": {
+          "stl_sha256": "6110e0481f05029e4862cda89c7d1a800e9356eddcab379f88c98a2272c5ca09",
+          "z": {
+            "expected": 60.75,
+            "first": 0.2,
+            "last": 60.76,
+            "delta": -0.01,
+            "layers": 758,
+            "gaps": []
+          },
+          "warnings": [
+            "悬垂"
+          ]
+        },
+        "H08L": {
+          "stl_sha256": "9371f76e167618057097d9154935983d7604f7dd3635201378f2e24e3c90435b",
+          "z": {
+            "expected": 5.932,
+            "first": 0.2,
+            "last": 5.96,
+            "delta": -0.028,
+            "layers": 73,
+            "gaps": []
+          },
+          "warnings": [
+            "尖边"
+          ]
+        },
+        "H08R": {
+          "stl_sha256": "4f4702f2d3f0509426ce12734007e6bef067478f470ed3de2785b19f1865c42c",
+          "z": {
+            "expected": 5.932,
+            "first": 0.2,
+            "last": 5.96,
+            "delta": -0.028,
+            "layers": 73,
+            "gaps": []
+          },
+          "warnings": [
+            "尖边"
+          ]
+        },
+        "L03": {
+          "stl_sha256": "f3bdc62fb95ff16ba7e9eefa6dee999922dc13eed886225c9c1a2641a48105f5",
+          "z": {
+            "expected": 45.3,
+            "first": 0.2,
+            "last": 45.32,
+            "delta": -0.02,
+            "layers": 565,
+            "gaps": []
+          },
+          "warnings": [
+            "悬垂",
+            "窄缝"
+          ]
+        },
+        "S11": {
+          "stl_sha256": "d8e0fe99919b8c4135a228be419399409db95559dbc1e0684d7cef06a426a652",
+          "z": {
+            "expected": 81.67,
+            "first": 0.2,
+            "last": 81.64,
+            "delta": 0.03,
+            "layers": 1019,
+            "gaps": []
+          },
+          "warnings": [
+            "悬垂"
+          ]
+        }
+      }
+    },
+    "09_Silver_Tree": {
+      "sha256": "00e26c855dabebb3e5eec14994fd395b368708a889371c2923c1159993b62849",
+      "source_sha256": "ec1ffc9e484cfe4e0344c276dc7bf2c95f0af251c64bb4eca92ecf59c2459770",
+      "max_coordinate_error_mm": 1.555e-05,
+      "preset": {
+        "printer_model": "Bambu Lab X2D",
+        "printer_settings_id": "Bambu Lab X2D 0.4 nozzle",
+        "printable_area": [
+          "0x0",
+          "256x0",
+          "256x256",
+          "0x256"
+        ],
+        "printable_height": "261",
+        "nozzle_diameter": [
+          "0.4",
+          "0.4"
+        ],
+        "curr_bed_type": "Textured PEI Plate",
+        "print_settings_id": "0.08mm High Quality @BBL X2D",
+        "filament_settings_id": [
+          "Bambu PLA Basic @BBL X2D 0.4 nozzle"
+        ],
+        "filament_type": [
+          "PLA"
+        ],
+        "filament_colour": [
+          "#AEB6C0"
+        ],
+        "different_settings_to_system": [
+          "enable_support;resolution;wall_generator;wall_loops",
+          "",
+          ""
+        ],
+        "extruder_nozzle_count": [
+          "1",
+          "1"
+        ],
+        "extruder_nozzle_diameter": [
+          "0.4",
+          "0.4"
+        ],
+        "extruder_nozzle_volume_type": [
+          "Standard",
+          "Standard"
+        ],
+        "extruder_nozzle_slot": [
+          "0",
+          "1"
+        ],
+        "wall_generator": "arachne",
+        "resolution": "0.006",
+        "support_top_z_distance": "0.08",
+        "wall_loops": "3",
+        "enable_support": "1",
+        "support_type": "tree(auto)",
+        "support_threshold_angle": "15",
+        "layer_height": "0.08",
+        "initial_layer_print_height": "0.2",
+        "sparse_infill_density": "15%",
+        "nozzle_temperature": [
+          "220",
+          "220",
+          "220",
+          "220",
+          "220",
+          "220"
+        ],
+        "nozzle_temperature_initial_layer": [
+          "220",
+          "220",
+          "220",
+          "220",
+          "220",
+          "220"
+        ],
+        "textured_plate_temp": [
+          "55"
+        ],
+        "textured_plate_temp_initial_layer": [
+          "55"
+        ]
+      },
+      "unsliced": true,
+      "readback": true,
+      "objects": 14,
+      "triangles": 46710,
+      "grams": 79.193,
+      "seconds": 46234,
+      "layers": 629,
+      "support_seconds": 10802.04,
+      "warning": "",
+      "parts": {
+        "C01L": {
+          "stl_sha256": "376de51f364e9c3b310945e3576ffa5b771cfc753c4dd3fecc691b8b1467b447",
+          "z": {
+            "expected": 25.0,
+            "first": 0.2,
+            "last": 25.0,
+            "delta": 0.0,
+            "layers": 311,
+            "gaps": []
+          },
+          "warnings": [
+            "悬垂",
+            "桥接"
+          ]
+        },
+        "C01R": {
+          "stl_sha256": "40be68d9f04dd072edda2036af0f95d4446322d3305a726da7ad2e7276cd3182",
+          "z": {
+            "expected": 25.0,
+            "first": 0.2,
+            "last": 25.0,
+            "delta": 0.0,
+            "layers": 311,
+            "gaps": []
+          },
+          "warnings": [
+            "悬垂",
+            "桥接"
+          ]
+        },
+        "C03": {
+          "stl_sha256": "ccc7c78a1c22b83ed65c03d68b7af4a6ec4fc3f39a36a5d74ea4511270d9c65d",
+          "z": {
+            "expected": 50.45,
+            "first": 0.2,
+            "last": 50.44,
+            "delta": 0.01,
+            "layers": 629,
+            "gaps": []
+          },
+          "warnings": [
+            "悬垂"
+          ]
+        },
+        "D01L": {
+          "stl_sha256": "be08052547084ae5a3a8a59a1ec4f2db78c6a23c1a0d05530c4a6242052ba94a",
+          "z": {
+            "expected": 9.5,
+            "first": 0.2,
+            "last": 9.48,
+            "delta": 0.02,
+            "layers": 117,
+            "gaps": []
+          },
+          "warnings": [
+            "尖边",
+            "悬垂",
+            "桥接",
+            "窄缝"
+          ]
+        },
+        "D01R": {
+          "stl_sha256": "b48526dcdf866cb5c51b8e43b67904a3e7442e62a93288c1b5a0d8fd560e0422",
+          "z": {
+            "expected": 9.5,
+            "first": 0.2,
+            "last": 9.48,
+            "delta": 0.02,
+            "layers": 117,
+            "gaps": []
+          },
+          "warnings": [
+            "尖边",
+            "悬垂",
+            "桥接",
+            "窄缝"
+          ]
+        },
+        "F03L": {
+          "stl_sha256": "7b7346c53b9c7af71df52f5dc36618bc31cafb762227a63404142c473f7a12f7",
+          "z": {
+            "expected": 15.65,
+            "first": 0.2,
+            "last": 15.64,
+            "delta": 0.01,
+            "layers": 194,
+            "gaps": []
+          },
+          "warnings": [
+            "悬垂"
+          ]
+        },
+        "F03R": {
+          "stl_sha256": "9c4541702dd0162ccb82c3c68187b9a97d611a00c09eb0408ff0d5e0506298f2",
+          "z": {
+            "expected": 15.65,
+            "first": 0.2,
+            "last": 15.64,
+            "delta": 0.01,
+            "layers": 194,
+            "gaps": []
+          },
+          "warnings": [
+            "悬垂"
+          ]
+        },
+        "F05": {
+          "stl_sha256": "c2b7c78225ee4550a7204ebe1f2f3eb6db60d7994e81c2b8f7c083ac0456ccb0",
+          "z": {
+            "expected": 27.47,
+            "first": 0.2,
+            "last": 27.48,
+            "delta": -0.01,
+            "layers": 342,
+            "gaps": []
+          },
+          "warnings": [
+            "悬垂",
+            "桥接"
+          ]
+        },
+        "G03": {
+          "stl_sha256": "8b4f518ec1d7b83cf4baf5068a720b763f30917e255abc5bed9b8a4b8c3fbe92",
+          "z": {
+            "expected": 10.36,
+            "first": 0.2,
+            "last": 10.36,
+            "delta": -0.0,
+            "layers": 128,
+            "gaps": []
+          },
+          "warnings": [
+            "悬垂",
+            "细孔"
+          ]
+        },
+        "H09L": {
+          "stl_sha256": "04ba853fbfcfdf30da1e8ea8dee0af4fcc4ad4080099c8e7dc65d5bc0f64c9f5",
+          "z": {
+            "expected": 8.009,
+            "first": 0.2,
+            "last": 8.04,
+            "delta": -0.031,
+            "layers": 99,
+            "gaps": []
+          },
+          "warnings": [
+            "悬垂"
+          ]
+        },
+        "H09R": {
+          "stl_sha256": "551d1c47944ffd2dec5ec3bceab8bfc09d0dd6b99ed32ea05cdf0ad1bb58f68b",
+          "z": {
+            "expected": 8.009,
+            "first": 0.2,
+            "last": 8.04,
+            "delta": -0.031,
+            "layers": 99,
+            "gaps": []
+          },
+          "warnings": [
+            "悬垂"
+          ]
+        },
+        "L05L": {
+          "stl_sha256": "8f545a28396ad71d442764c961fafe63fadf4e47f59230ecf3d047b27f95a945",
+          "z": {
+            "expected": 17.03,
+            "first": 0.2,
+            "last": 17.0,
+            "delta": 0.03,
+            "layers": 211,
+            "gaps": []
+          },
+          "warnings": [
+            "尖边",
+            "悬垂"
+          ]
+        },
+        "L05R": {
+          "stl_sha256": "e23bb21b8cdd0e7bb042efb916624fa9a79b879755f8a1693ba517a56ca7ee08",
+          "z": {
+            "expected": 17.03,
+            "first": 0.2,
+            "last": 17.0,
+            "delta": 0.03,
+            "layers": 211,
+            "gaps": []
+          },
+          "warnings": [
+            "尖边",
+            "悬垂"
+          ]
+        },
+        "L07": {
+          "stl_sha256": "9bb80901196ef08909285e6e2f9abceaff24d8e6ee2ea00d735d1a0573414dcb",
+          "z": {
+            "expected": 7.33,
+            "first": 0.2,
+            "last": 7.32,
+            "delta": 0.01,
+            "layers": 90,
+            "gaps": []
+          },
+          "warnings": [
+            "悬垂"
+          ]
+        }
+      }
+    },
+    "10_Red": {
+      "sha256": "6b883c784a2c7a59fd81e480d451d155d781fa1413ce0b5d1206fc5e4b5b60f0",
+      "source_sha256": "9371b276ddf83602a79678c5baf53133404bd2b198360bec282eecd9f965d807",
+      "max_coordinate_error_mm": 7.63e-06,
+      "preset": {
+        "printer_model": "Bambu Lab X2D",
+        "printer_settings_id": "Bambu Lab X2D 0.4 nozzle",
+        "printable_area": [
+          "0x0",
+          "256x0",
+          "256x256",
+          "0x256"
+        ],
+        "printable_height": "261",
+        "nozzle_diameter": [
+          "0.4",
+          "0.4"
+        ],
+        "curr_bed_type": "Textured PEI Plate",
+        "print_settings_id": "0.08mm High Quality @BBL X2D",
+        "filament_settings_id": [
+          "Bambu PLA Basic @BBL X2D 0.4 nozzle"
+        ],
+        "filament_type": [
+          "PLA"
+        ],
+        "filament_colour": [
+          "#DD1725"
+        ],
+        "different_settings_to_system": [
+          "resolution;wall_generator;wall_loops",
+          "",
+          ""
+        ],
+        "extruder_nozzle_count": [
+          "1",
+          "1"
+        ],
+        "extruder_nozzle_diameter": [
+          "0.4",
+          "0.4"
+        ],
+        "extruder_nozzle_volume_type": [
+          "Standard",
+          "Standard"
+        ],
+        "extruder_nozzle_slot": [
+          "0",
+          "1"
+        ],
+        "wall_generator": "arachne",
+        "resolution": "0.006",
+        "support_top_z_distance": "0.08",
+        "wall_loops": "3",
+        "enable_support": "0",
+        "support_type": "tree(auto)",
+        "support_threshold_angle": "15",
+        "layer_height": "0.08",
+        "initial_layer_print_height": "0.2",
+        "sparse_infill_density": "15%",
+        "nozzle_temperature": [
+          "220",
+          "220",
+          "220",
+          "220",
+          "220",
+          "220"
+        ],
+        "nozzle_temperature_initial_layer": [
+          "220",
+          "220",
+          "220",
+          "220",
+          "220",
+          "220"
+        ],
+        "textured_plate_temp": [
+          "55"
+        ],
+        "textured_plate_temp_initial_layer": [
+          "55"
+        ]
+      },
+      "unsliced": true,
+      "readback": true,
+      "objects": 1,
+      "triangles": 15054,
+      "grams": 3.288,
+      "seconds": 2235,
+      "layers": 414,
+      "support_seconds": 0,
+      "warning": "",
+      "parts": {
+        "C04": {
+          "stl_sha256": "6165d9976a99171106670b8433f33351bcb681890341fcfaed60ef298b31e1e0",
+          "z": {
+            "expected": 33.2,
+            "first": 0.2,
+            "last": 33.24,
+            "delta": -0.04,
+            "layers": 414,
+            "gaps": []
+          },
+          "warnings": [
+            "悬垂"
+          ]
+        }
+      }
+    },
+    "11_Red_Normal": {
+      "sha256": "d32b7178f487436cefb63d3e7c74a2e5e74145dae464dc727ca5a790049b6025",
+      "source_sha256": "ed095e2aa173bd25d13fe072b5db73d601216b754872ddc6c0b88591ec591646",
+      "max_coordinate_error_mm": 1.158e-05,
+      "preset": {
+        "printer_model": "Bambu Lab X2D",
+        "printer_settings_id": "Bambu Lab X2D 0.4 nozzle",
+        "printable_area": [
+          "0x0",
+          "256x0",
+          "256x256",
+          "0x256"
+        ],
+        "printable_height": "261",
+        "nozzle_diameter": [
+          "0.4",
+          "0.4"
+        ],
+        "curr_bed_type": "Textured PEI Plate",
+        "print_settings_id": "0.08mm High Quality @BBL X2D",
+        "filament_settings_id": [
+          "Bambu PLA Basic @BBL X2D 0.4 nozzle"
+        ],
+        "filament_type": [
+          "PLA"
+        ],
+        "filament_colour": [
+          "#DD1725"
+        ],
+        "different_settings_to_system": [
+          "enable_support;resolution;support_type;wall_generator;wall_loops",
+          "",
+          ""
+        ],
+        "extruder_nozzle_count": [
+          "1",
+          "1"
+        ],
+        "extruder_nozzle_diameter": [
+          "0.4",
+          "0.4"
+        ],
+        "extruder_nozzle_volume_type": [
+          "Standard",
+          "Standard"
+        ],
+        "extruder_nozzle_slot": [
+          "0",
+          "1"
+        ],
+        "wall_generator": "arachne",
+        "resolution": "0.006",
+        "support_top_z_distance": "0.08",
+        "wall_loops": "3",
+        "enable_support": "1",
+        "support_type": "normal(auto)",
+        "support_threshold_angle": "15",
+        "layer_height": "0.08",
+        "initial_layer_print_height": "0.2",
+        "sparse_infill_density": "15%",
+        "nozzle_temperature": [
+          "220",
+          "220",
+          "220",
+          "220",
+          "220",
+          "220"
+        ],
+        "nozzle_temperature_initial_layer": [
+          "220",
+          "220",
+          "220",
+          "220",
+          "220",
+          "220"
+        ],
+        "textured_plate_temp": [
+          "55"
+        ],
+        "textured_plate_temp_initial_layer": [
+          "55"
+        ]
+      },
+      "unsliced": true,
+      "readback": true,
+      "objects": 4,
+      "triangles": 85738,
+      "grams": 137.9,
+      "seconds": 51653,
+      "layers": 1135,
+      "support_seconds": 5704.79,
+      "warning": "",
+      "parts": {
+        "G02": {
+          "stl_sha256": "fe2b15d2819b7b5887988ab7e07d2ccbaee5864fa9634cb1c563bd5ae427163f",
+          "z": {
+            "expected": 49.663,
+            "first": 0.2,
+            "last": 49.64,
+            "delta": 0.023,
+            "layers": 619,
+            "gaps": []
+          },
+          "warnings": [
+            "尖边",
+            "悬垂"
+          ]
+        },
+        "H01": {
+          "stl_sha256": "0a8345e3d2b8f6a4c36175881fc2fe5aa718e1e4656549645eb41c50e1b62735",
+          "z": {
+            "expected": 67.865,
+            "first": 0.2,
+            "last": 67.88,
+            "delta": -0.015,
+            "layers": 847,
+            "gaps": []
+          },
+          "warnings": [
+            "尖边",
+            "悬垂",
+            "桥接"
+          ]
+        },
+        "J02L": {
+          "stl_sha256": "3cb6f9dcede1903cfec1053f5f67fdb9bf3be327bf19bad3ba8a543cd4be8b58",
+          "z": {
+            "expected": 10.559,
+            "first": 0.2,
+            "last": 10.52,
+            "delta": 0.039,
+            "layers": 130,
+            "gaps": []
+          },
+          "warnings": [
+            "悬垂"
+          ]
+        },
+        "J02R": {
+          "stl_sha256": "8846ebdfa380d9265a9684d914d2ac5e39c88d8aca230797546e46e7579b4314",
+          "z": {
+            "expected": 10.559,
+            "first": 0.2,
+            "last": 10.52,
+            "delta": 0.039,
+            "layers": 130,
+            "gaps": []
+          },
+          "warnings": [
+            "悬垂"
+          ]
+        }
+      }
+    },
+    "12_Red_Normal": {
+      "sha256": "64a8e106cad94831db582b5151cd06e3cc74eeee50239d65837f0bb653470c5b",
+      "source_sha256": "6ec5dbbb7600d75b20279cdfc6074d98f21ba638dd7802595942b8cbb76ea992",
+      "max_coordinate_error_mm": 1.521e-05,
+      "preset": {
+        "printer_model": "Bambu Lab X2D",
+        "printer_settings_id": "Bambu Lab X2D 0.4 nozzle",
+        "printable_area": [
+          "0x0",
+          "256x0",
+          "256x256",
+          "0x256"
+        ],
+        "printable_height": "261",
+        "nozzle_diameter": [
+          "0.4",
+          "0.4"
+        ],
+        "curr_bed_type": "Textured PEI Plate",
+        "print_settings_id": "0.08mm High Quality @BBL X2D",
+        "filament_settings_id": [
+          "Bambu PLA Basic @BBL X2D 0.4 nozzle"
+        ],
+        "filament_type": [
+          "PLA"
+        ],
+        "filament_colour": [
+          "#DD1725"
+        ],
+        "different_settings_to_system": [
+          "enable_support;resolution;support_type;wall_generator;wall_loops",
+          "",
+          ""
+        ],
+        "extruder_nozzle_count": [
+          "1",
+          "1"
+        ],
+        "extruder_nozzle_diameter": [
+          "0.4",
+          "0.4"
+        ],
+        "extruder_nozzle_volume_type": [
+          "Standard",
+          "Standard"
+        ],
+        "extruder_nozzle_slot": [
+          "0",
+          "1"
+        ],
+        "wall_generator": "arachne",
+        "resolution": "0.006",
+        "support_top_z_distance": "0.08",
+        "wall_loops": "3",
+        "enable_support": "1",
+        "support_type": "normal(auto)",
+        "support_threshold_angle": "15",
+        "layer_height": "0.08",
+        "initial_layer_print_height": "0.2",
+        "sparse_infill_density": "15%",
+        "nozzle_temperature": [
+          "220",
+          "220",
+          "220",
+          "220",
+          "220",
+          "220"
+        ],
+        "nozzle_temperature_initial_layer": [
+          "220",
+          "220",
+          "220",
+          "220",
+          "220",
+          "220"
+        ],
+        "textured_plate_temp": [
+          "55"
+        ],
+        "textured_plate_temp_initial_layer": [
+          "55"
+        ]
+      },
+      "unsliced": true,
+      "readback": true,
+      "objects": 4,
+      "triangles": 29224,
+      "grams": 47.74,
+      "seconds": 15047,
+      "layers": 729,
+      "support_seconds": 1426.02,
+      "warning": "",
+      "parts": {
+        "D05": {
+          "stl_sha256": "1160e6e93fd1d6a125553bc5a3b5d25ded21a40c32d2ce20451dec764ee21c5f",
+          "z": {
+            "expected": 45.94,
+            "first": 0.2,
+            "last": 45.96,
+            "delta": -0.02,
+            "layers": 573,
+            "gaps": []
+          },
+          "warnings": [
+            "尖边",
+            "悬垂"
+          ]
+        },
+        "K03": {
+          "stl_sha256": "7c0db9d8f9791cad5dd325c3750b804ea7d461ed3ad4849463bcd5e6c66b49fe",
+          "z": {
+            "expected": 29.01,
+            "first": 0.2,
+            "last": 29.0,
+            "delta": 0.01,
+            "layers": 361,
+            "gaps": []
+          },
+          "warnings": [
+            "悬垂"
+          ]
+        },
+        "S01L": {
+          "stl_sha256": "92d1934119bec2d74f991853f7a0e0f6e4ac7566be097a939cd19c39cde7e3ab",
+          "z": {
+            "expected": 5.2,
+            "first": 0.2,
+            "last": 5.16,
+            "delta": 0.04,
+            "layers": 63,
+            "gaps": []
+          },
+          "warnings": [
+            "悬垂",
+            "窄缝"
+          ]
+        },
+        "S01R": {
+          "stl_sha256": "f961b6cc95dde70efb6e03c5b16d46367b000d47f128ad1713a989c663c1077a",
+          "z": {
+            "expected": 5.2,
+            "first": 0.2,
+            "last": 5.16,
+            "delta": 0.04,
+            "layers": 63,
+            "gaps": []
+          },
+          "warnings": [
+            "悬垂",
+            "窄缝"
+          ]
+        }
+      }
+    },
+    "13_Blue_Tree": {
+      "sha256": "d92d7e33a975e08ee5a62639a7756bc9f901a95090c621907cb7eb88d0e7fe75",
+      "source_sha256": "c20ef2d665b6da908c013d3afe99b153cf58084833f9033f6d5f602ea137bf6c",
+      "max_coordinate_error_mm": 1.572e-05,
+      "preset": {
+        "printer_model": "Bambu Lab X2D",
+        "printer_settings_id": "Bambu Lab X2D 0.4 nozzle",
+        "printable_area": [
+          "0x0",
+          "256x0",
+          "256x256",
+          "0x256"
+        ],
+        "printable_height": "261",
+        "nozzle_diameter": [
+          "0.4",
+          "0.4"
+        ],
+        "curr_bed_type": "Textured PEI Plate",
+        "print_settings_id": "0.08mm High Quality @BBL X2D",
+        "filament_settings_id": [
+          "Bambu PLA Basic @BBL X2D 0.4 nozzle"
+        ],
+        "filament_type": [
+          "PLA"
+        ],
+        "filament_colour": [
+          "#0095DF"
+        ],
+        "different_settings_to_system": [
+          "enable_support;resolution;wall_generator;wall_loops",
+          "",
+          ""
+        ],
+        "extruder_nozzle_count": [
+          "1",
+          "1"
+        ],
+        "extruder_nozzle_diameter": [
+          "0.4",
+          "0.4"
+        ],
+        "extruder_nozzle_volume_type": [
+          "Standard",
+          "Standard"
+        ],
+        "extruder_nozzle_slot": [
+          "0",
+          "1"
+        ],
+        "wall_generator": "arachne",
+        "resolution": "0.006",
+        "support_top_z_distance": "0.08",
+        "wall_loops": "3",
+        "enable_support": "1",
+        "support_type": "tree(auto)",
+        "support_threshold_angle": "15",
+        "layer_height": "0.08",
+        "initial_layer_print_height": "0.2",
+        "sparse_infill_density": "15%",
+        "nozzle_temperature": [
+          "220",
+          "220",
+          "220",
+          "220",
+          "220",
+          "220"
+        ],
+        "nozzle_temperature_initial_layer": [
+          "220",
+          "220",
+          "220",
+          "220",
+          "220",
+          "220"
+        ],
+        "textured_plate_temp": [
+          "55"
+        ],
+        "textured_plate_temp_initial_layer": [
+          "55"
+        ]
+      },
+      "unsliced": true,
+      "readback": true,
+      "objects": 10,
+      "triangles": 26576,
+      "grams": 42.079,
+      "seconds": 25759,
+      "layers": 247,
+      "support_seconds": 8423.19,
+      "warning": "",
+      "parts": {
+        "D11L": {
+          "stl_sha256": "622b531ba2b940c5f92ddda7a2ea074a30be6daa5d3e209b1e03e99d04ffad3f",
+          "z": {
+            "expected": 8.84,
+            "first": 0.2,
+            "last": 8.84,
+            "delta": 0.0,
+            "layers": 109,
+            "gaps": []
+          },
+          "warnings": [
+            "悬垂"
+          ]
+        },
+        "D11R": {
+          "stl_sha256": "e5845550f333279ed8cafc8b0b690b767d78e9bae9a2d491bed60f37ce703585",
+          "z": {
+            "expected": 8.84,
+            "first": 0.2,
+            "last": 8.84,
+            "delta": 0.0,
+            "layers": 109,
+            "gaps": []
+          },
+          "warnings": [
+            "悬垂"
+          ]
+        },
+        "H05L": {
+          "stl_sha256": "ca1586c7a196ad289f139c61635076fe1d194f123d0fb931099c5513c2b6b4c9",
+          "z": {
+            "expected": 19.48,
+            "first": 0.2,
+            "last": 19.48,
+            "delta": -0.0,
+            "layers": 242,
+            "gaps": []
+          },
+          "warnings": [
+            "尖边",
+            "悬垂"
+          ]
+        },
+        "H05R": {
+          "stl_sha256": "0c5742d0af3f27b8e8be77aac28a35379453db934b5fac6ffc64a82d4368239b",
+          "z": {
+            "expected": 19.48,
+            "first": 0.2,
+            "last": 19.48,
+            "delta": -0.0,
+            "layers": 242,
+            "gaps": []
+          },
+          "warnings": [
+            "尖边",
+            "悬垂"
+          ]
+        },
+        "J03L": {
+          "stl_sha256": "5486ef1c66ac016a052c95c85decff1958f569f3e3f1b2cd814396e5a939a81b",
+          "z": {
+            "expected": 9.841,
+            "first": 0.2,
+            "last": 9.88,
+            "delta": -0.039,
+            "layers": 122,
+            "gaps": []
+          },
+          "warnings": [
+            "悬垂"
+          ]
+        },
+        "J03R": {
+          "stl_sha256": "8891ce8cbaf6feab5eb806907aa7a247ef996a5d6229de1350714182614fecae",
+          "z": {
+            "expected": 9.841,
+            "first": 0.2,
+            "last": 9.88,
+            "delta": -0.039,
+            "layers": 122,
+            "gaps": []
+          },
+          "warnings": [
+            "悬垂"
+          ]
+        },
+        "J07L": {
+          "stl_sha256": "abb10279d4caa02cc90f78f7fa0405f410361549c49cac4e9508e90926e252b2",
+          "z": {
+            "expected": 7.551,
+            "first": 0.2,
+            "last": 7.56,
+            "delta": -0.009,
+            "layers": 93,
+            "gaps": []
+          },
+          "warnings": [
+            "悬垂"
+          ]
+        },
+        "J07R": {
+          "stl_sha256": "e8354fdfc431c00cec2163795ea53810079bf4b515730f9e4c711c51cdc12b24",
+          "z": {
+            "expected": 7.551,
+            "first": 0.2,
+            "last": 7.56,
+            "delta": -0.009,
+            "layers": 93,
+            "gaps": []
+          },
+          "warnings": [
+            "悬垂"
+          ]
+        },
+        "K04L": {
+          "stl_sha256": "9e4fb6f42be96b416f8b8443e17e3ae0a813d9c17b1f2483e94d1af310040479",
+          "z": {
+            "expected": 19.88,
+            "first": 0.2,
+            "last": 19.88,
+            "delta": -0.0,
+            "layers": 247,
+            "gaps": []
+          },
+          "warnings": [
+            "悬垂"
+          ]
+        },
+        "K04R": {
+          "stl_sha256": "fbf80c6ad434fb4248233c1257b7943db478cd197d38861cf7b5fe5c080278c3",
+          "z": {
+            "expected": 19.88,
+            "first": 0.2,
+            "last": 19.88,
+            "delta": -0.0,
+            "layers": 247,
+            "gaps": []
+          },
+          "warnings": [
+            "悬垂"
+          ]
+        }
+      }
+    },
+    "14_White": {
+      "sha256": "776a333a67a577183169e17ae0ed064d01f4a48525e85faa48938f0483b08f39",
+      "source_sha256": "b706f46aad854daad7c72541fd4f5e57c065ac732b00b3dc47157491e7ebac68",
+      "max_coordinate_error_mm": 1.187e-05,
+      "preset": {
+        "printer_model": "Bambu Lab X2D",
+        "printer_settings_id": "Bambu Lab X2D 0.4 nozzle",
+        "printable_area": [
+          "0x0",
+          "256x0",
+          "256x256",
+          "0x256"
+        ],
+        "printable_height": "261",
+        "nozzle_diameter": [
+          "0.4",
+          "0.4"
+        ],
+        "curr_bed_type": "Textured PEI Plate",
+        "print_settings_id": "0.08mm High Quality @BBL X2D",
+        "filament_settings_id": [
+          "Bambu PLA Basic @BBL X2D 0.4 nozzle"
+        ],
+        "filament_type": [
+          "PLA"
+        ],
+        "filament_colour": [
+          "#F3F6F7"
+        ],
+        "different_settings_to_system": [
+          "resolution;wall_generator;wall_loops",
+          "",
+          ""
+        ],
+        "extruder_nozzle_count": [
+          "1",
+          "1"
+        ],
+        "extruder_nozzle_diameter": [
+          "0.4",
+          "0.4"
+        ],
+        "extruder_nozzle_volume_type": [
+          "Standard",
+          "Standard"
+        ],
+        "extruder_nozzle_slot": [
+          "0",
+          "1"
+        ],
+        "wall_generator": "arachne",
+        "resolution": "0.006",
+        "support_top_z_distance": "0.08",
+        "wall_loops": "3",
+        "enable_support": "0",
+        "support_type": "tree(auto)",
+        "support_threshold_angle": "15",
+        "layer_height": "0.08",
+        "initial_layer_print_height": "0.2",
+        "sparse_infill_density": "15%",
+        "nozzle_temperature": [
+          "220",
+          "220",
+          "220",
+          "220",
+          "220",
+          "220"
+        ],
+        "nozzle_temperature_initial_layer": [
+          "220",
+          "220",
+          "220",
+          "220",
+          "220",
+          "220"
+        ],
+        "textured_plate_temp": [
+          "55"
+        ],
+        "textured_plate_temp_initial_layer": [
+          "55"
+        ]
+      },
+      "unsliced": true,
+      "readback": true,
+      "objects": 3,
+      "triangles": 14252,
+      "grams": 9.273,
+      "seconds": 4179,
+      "layers": 117,
+      "support_seconds": 0,
+      "warning": "",
+      "parts": {
+        "H02": {
+          "stl_sha256": "e4c76da3a931c4c9300b9ade70c719b048ef814b7e2de5d340e92d47900d4dc6",
+          "z": {
+            "expected": 9.446,
+            "first": 0.2,
+            "last": 9.48,
+            "delta": -0.034,
+            "layers": 117,
+            "gaps": []
+          },
+          "warnings": []
+        },
+        "J05L": {
+          "stl_sha256": "1a6a411261ba0022a2ef65a24ee25839da13be6a17a7d57e7d1c5c561b9ce00f",
+          "z": {
+            "expected": 5.52,
+            "first": 0.2,
+            "last": 5.48,
+            "delta": 0.04,
+            "layers": 67,
+            "gaps": []
+          },
+          "warnings": []
+        },
+        "J05R": {
+          "stl_sha256": "c0ccade2e53a6755caa53e3440758cf9cc5880edd152fbc77a81d335576d9314",
+          "z": {
+            "expected": 5.52,
+            "first": 0.2,
+            "last": 5.48,
+            "delta": 0.04,
+            "layers": 67,
+            "gaps": []
+          },
+          "warnings": []
+        }
+      }
+    },
+    "15_White_Tree": {
+      "sha256": "9b77a2c57d93bd6b78a793a7c55d615017b6f5da74f3e2033c59ffbcf8d6bcbf",
+      "source_sha256": "e81c60174eb0ca1505a1f4ca0e6fc4f0b7f91ab95d90e01eb14f38164ef70103",
+      "max_coordinate_error_mm": 1.564e-05,
+      "preset": {
+        "printer_model": "Bambu Lab X2D",
+        "printer_settings_id": "Bambu Lab X2D 0.4 nozzle",
+        "printable_area": [
+          "0x0",
+          "256x0",
+          "256x256",
+          "0x256"
+        ],
+        "printable_height": "261",
+        "nozzle_diameter": [
+          "0.4",
+          "0.4"
+        ],
+        "curr_bed_type": "Textured PEI Plate",
+        "print_settings_id": "0.08mm High Quality @BBL X2D",
+        "filament_settings_id": [
+          "Bambu PLA Basic @BBL X2D 0.4 nozzle"
+        ],
+        "filament_type": [
+          "PLA"
+        ],
+        "filament_colour": [
+          "#F3F6F7"
+        ],
+        "different_settings_to_system": [
+          "enable_support;resolution;wall_generator;wall_loops",
+          "",
+          ""
+        ],
+        "extruder_nozzle_count": [
+          "1",
+          "1"
+        ],
+        "extruder_nozzle_diameter": [
+          "0.4",
+          "0.4"
+        ],
+        "extruder_nozzle_volume_type": [
+          "Standard",
+          "Standard"
+        ],
+        "extruder_nozzle_slot": [
+          "0",
+          "1"
+        ],
+        "wall_generator": "arachne",
+        "resolution": "0.006",
+        "support_top_z_distance": "0.08",
+        "wall_loops": "3",
+        "enable_support": "1",
+        "support_type": "tree(auto)",
+        "support_threshold_angle": "15",
+        "layer_height": "0.08",
+        "initial_layer_print_height": "0.2",
+        "sparse_infill_density": "15%",
+        "nozzle_temperature": [
+          "220",
+          "220",
+          "220",
+          "220",
+          "220",
+          "220"
+        ],
+        "nozzle_temperature_initial_layer": [
+          "220",
+          "220",
+          "220",
+          "220",
+          "220",
+          "220"
+        ],
+        "textured_plate_temp": [
+          "55"
+        ],
+        "textured_plate_temp_initial_layer": [
+          "55"
+        ]
+      },
+      "unsliced": true,
+      "readback": true,
+      "objects": 2,
+      "triangles": 6784,
+      "grams": 10.693,
+      "seconds": 7160,
+      "layers": 107,
+      "support_seconds": 2568.2,
+      "warning": "",
+      "parts": {
+        "J04L": {
+          "stl_sha256": "7d1f028bd3caaf19964bb6c8384103371570b6a69231065f593f6a57d9c8113d",
+          "z": {
+            "expected": 8.71,
+            "first": 0.2,
+            "last": 8.68,
+            "delta": 0.03,
+            "layers": 107,
+            "gaps": []
+          },
+          "warnings": [
+            "悬垂"
+          ]
+        },
+        "J04R": {
+          "stl_sha256": "f88e33312d6085d047870578a6909c407fd9364e936f5736240ee563bd201d22",
+          "z": {
+            "expected": 8.71,
+            "first": 0.2,
+            "last": 8.68,
+            "delta": 0.03,
+            "layers": 107,
+            "gaps": []
+          },
+          "warnings": [
+            "悬垂"
+          ]
+        }
+      }
+    },
+    "16_Navy": {
+      "sha256": "3d1bb9d2a50d6d742a7935a596489be176e3f4717d748e5e50caf2aa9e463adf",
+      "source_sha256": "35fda026ffa9e25887bac8e0ad85f069e28e603e86bebd8226595b1e8f774ec9",
+      "max_coordinate_error_mm": 1.524e-05,
+      "preset": {
+        "printer_model": "Bambu Lab X2D",
+        "printer_settings_id": "Bambu Lab X2D 0.4 nozzle",
+        "printable_area": [
+          "0x0",
+          "256x0",
+          "256x256",
+          "0x256"
+        ],
+        "printable_height": "261",
+        "nozzle_diameter": [
+          "0.4",
+          "0.4"
+        ],
+        "curr_bed_type": "Textured PEI Plate",
+        "print_settings_id": "0.08mm High Quality @BBL X2D",
+        "filament_settings_id": [
+          "Bambu PLA Basic @BBL X2D 0.4 nozzle"
+        ],
+        "filament_type": [
+          "PLA"
+        ],
+        "filament_colour": [
+          "#102864"
+        ],
+        "different_settings_to_system": [
+          "resolution;wall_generator;wall_loops",
+          "",
+          ""
+        ],
+        "extruder_nozzle_count": [
+          "1",
+          "1"
+        ],
+        "extruder_nozzle_diameter": [
+          "0.4",
+          "0.4"
+        ],
+        "extruder_nozzle_volume_type": [
+          "Standard",
+          "Standard"
+        ],
+        "extruder_nozzle_slot": [
+          "0",
+          "1"
+        ],
+        "wall_generator": "arachne",
+        "resolution": "0.006",
+        "support_top_z_distance": "0.08",
+        "wall_loops": "3",
+        "enable_support": "0",
+        "support_type": "tree(auto)",
+        "support_threshold_angle": "15",
+        "layer_height": "0.08",
+        "initial_layer_print_height": "0.2",
+        "sparse_infill_density": "15%",
+        "nozzle_temperature": [
+          "220",
+          "220",
+          "220",
+          "220",
+          "220",
+          "220"
+        ],
+        "nozzle_temperature_initial_layer": [
+          "220",
+          "220",
+          "220",
+          "220",
+          "220",
+          "220"
+        ],
+        "textured_plate_temp": [
+          "55"
+        ],
+        "textured_plate_temp_initial_layer": [
+          "55"
+        ]
+      },
+      "unsliced": true,
+      "readback": true,
+      "objects": 6,
+      "triangles": 11048,
+      "grams": 2.698,
+      "seconds": 1934,
+      "layers": 73,
+      "support_seconds": 0,
+      "warning": "",
+      "parts": {
+        "H21": {
+          "stl_sha256": "4665d1db79c89b0531a185a42e9e97f170881ade2e1afb9875b7394cbcd232bb",
+          "z": {
+            "expected": 5.96,
+            "first": 0.2,
+            "last": 5.96,
+            "delta": -0.0,
+            "layers": 73,
+            "gaps": []
+          },
+          "warnings": []
+        },
+        "H22": {
+          "stl_sha256": "d19ad286d6093598ad16633045fd953fb723895c096e12b86427cd766cb21a2e",
+          "z": {
+            "expected": 5.805,
+            "first": 0.2,
+            "last": 5.8,
+            "delta": 0.005,
+            "layers": 71,
+            "gaps": []
+          },
+          "warnings": []
+        },
+        "J11L": {
+          "stl_sha256": "e1d9be581d5ae11af20e093f919fd94c412ecd7c1aa112574d4c0ad1377edcbe",
+          "z": {
+            "expected": 3.089,
+            "first": 0.2,
+            "last": 3.08,
+            "delta": 0.009,
+            "layers": 37,
+            "gaps": []
+          },
+          "warnings": []
+        },
+        "J11R": {
+          "stl_sha256": "655a5fc6cf2507a8d8eea97f9faa4a3c7be02c77d9daef388d457e895ebd10f4",
+          "z": {
+            "expected": 3.089,
+            "first": 0.2,
+            "last": 3.08,
+            "delta": 0.009,
+            "layers": 37,
+            "gaps": []
+          },
+          "warnings": []
+        },
+        "J12L": {
+          "stl_sha256": "e56b677a820a81122a14f6d313eb7bc5370ca001fc77cdfb1a07becb9722c98b",
+          "z": {
+            "expected": 3.089,
+            "first": 0.2,
+            "last": 3.08,
+            "delta": 0.009,
+            "layers": 37,
+            "gaps": []
+          },
+          "warnings": []
+        },
+        "J12R": {
+          "stl_sha256": "027b547e0b67db49fa49001605d12ac7d89161f26644f9cfb57afe78e2cfff77",
+          "z": {
+            "expected": 3.089,
+            "first": 0.2,
+            "last": 3.08,
+            "delta": 0.009,
+            "layers": 37,
+            "gaps": []
+          },
+          "warnings": []
+        }
+      }
+    },
+    "17_Gold": {
+      "sha256": "c56a0057af9d47156e78c5fd913668c17f7f69ab620393f160bb1fb388fb75af",
+      "source_sha256": "956131922683b1e90d9afe7d86f4cd04d79a2ce9260816ee7aedb73e1f1d8305",
+      "max_coordinate_error_mm": 1.483e-05,
+      "preset": {
+        "printer_model": "Bambu Lab X2D",
+        "printer_settings_id": "Bambu Lab X2D 0.4 nozzle",
+        "printable_area": [
+          "0x0",
+          "256x0",
+          "256x256",
+          "0x256"
+        ],
+        "printable_height": "261",
+        "nozzle_diameter": [
+          "0.4",
+          "0.4"
+        ],
+        "curr_bed_type": "Textured PEI Plate",
+        "print_settings_id": "0.08mm High Quality @BBL X2D",
+        "filament_settings_id": [
+          "Bambu PLA Basic @BBL X2D 0.4 nozzle"
+        ],
+        "filament_type": [
+          "PLA"
+        ],
+        "filament_colour": [
+          "#CF973C"
+        ],
+        "different_settings_to_system": [
+          "resolution;wall_generator;wall_loops",
+          "",
+          ""
+        ],
+        "extruder_nozzle_count": [
+          "1",
+          "1"
+        ],
+        "extruder_nozzle_diameter": [
+          "0.4",
+          "0.4"
+        ],
+        "extruder_nozzle_volume_type": [
+          "Standard",
+          "Standard"
+        ],
+        "extruder_nozzle_slot": [
+          "0",
+          "1"
+        ],
+        "wall_generator": "arachne",
+        "resolution": "0.006",
+        "support_top_z_distance": "0.08",
+        "wall_loops": "3",
+        "enable_support": "0",
+        "support_type": "tree(auto)",
+        "support_threshold_angle": "15",
+        "layer_height": "0.08",
+        "initial_layer_print_height": "0.2",
+        "sparse_infill_density": "15%",
+        "nozzle_temperature": [
+          "220",
+          "220",
+          "220",
+          "220",
+          "220",
+          "220"
+        ],
+        "nozzle_temperature_initial_layer": [
+          "220",
+          "220",
+          "220",
+          "220",
+          "220",
+          "220"
+        ],
+        "textured_plate_temp": [
+          "55"
+        ],
+        "textured_plate_temp_initial_layer": [
+          "55"
+        ]
+      },
+      "unsliced": true,
+      "readback": true,
+      "objects": 4,
+      "triangles": 6528,
+      "grams": 5.672,
+      "seconds": 3337,
+      "layers": 383,
+      "support_seconds": 0,
+      "warning": "",
+      "parts": {
+        "D02L": {
+          "stl_sha256": "7a7e2ba81838f1a468f6db2475018504d388d77180a142a1499a8345620bc645",
+          "z": {
+            "expected": 30.75,
+            "first": 0.2,
+            "last": 30.76,
+            "delta": -0.01,
+            "layers": 383,
+            "gaps": []
+          },
+          "warnings": [
+            "悬垂"
+          ]
+        },
+        "D02R": {
+          "stl_sha256": "d928a65208b728cd71f7450e24d8bb376ea3c0f663f933cd14ec111ebc09c1a1",
+          "z": {
+            "expected": 30.75,
+            "first": 0.2,
+            "last": 30.76,
+            "delta": -0.01,
+            "layers": 383,
+            "gaps": []
+          },
+          "warnings": [
+            "悬垂"
+          ]
+        },
+        "D03L": {
+          "stl_sha256": "379bb60fdaf90a8689b10cfca01bac202b7f1eb423f22374f1b55c0364477141",
+          "z": {
+            "expected": 27.7,
+            "first": 0.2,
+            "last": 27.72,
+            "delta": -0.02,
+            "layers": 345,
+            "gaps": []
+          },
+          "warnings": [
+            "悬垂"
+          ]
+        },
+        "D03R": {
+          "stl_sha256": "b6dff235c4425fd63c238565741809c644376c7a59d93b5b317ed850cf543e00",
+          "z": {
+            "expected": 27.7,
+            "first": 0.2,
+            "last": 27.72,
+            "delta": -0.02,
+            "layers": 345,
+            "gaps": []
+          },
+          "warnings": [
+            "悬垂"
+          ]
+        }
+      }
+    },
+    "18_Screen_Tree": {
+      "sha256": "75023f60b3180c83b230b501767b33f47d5a3f5752503ecff38e4f787b310a4d",
+      "source_sha256": "9e53132f3f80ff5628b2187e0ba739cb715bcffd99fb8189d132a31ab0e33157",
+      "max_coordinate_error_mm": 7.68e-06,
+      "preset": {
+        "printer_model": "Bambu Lab X2D",
+        "printer_settings_id": "Bambu Lab X2D 0.4 nozzle",
+        "printable_area": [
+          "0x0",
+          "256x0",
+          "256x256",
+          "0x256"
+        ],
+        "printable_height": "261",
+        "nozzle_diameter": [
+          "0.4",
+          "0.4"
+        ],
+        "curr_bed_type": "Textured PEI Plate",
+        "print_settings_id": "0.08mm High Quality @BBL X2D",
+        "filament_settings_id": [
+          "Bambu PLA Basic @BBL X2D 0.4 nozzle"
+        ],
+        "filament_type": [
+          "PLA"
+        ],
+        "filament_colour": [
+          "#759DB6"
+        ],
+        "different_settings_to_system": [
+          "enable_support;resolution;wall_generator;wall_loops",
+          "",
+          ""
+        ],
+        "extruder_nozzle_count": [
+          "1",
+          "1"
+        ],
+        "extruder_nozzle_diameter": [
+          "0.4",
+          "0.4"
+        ],
+        "extruder_nozzle_volume_type": [
+          "Standard",
+          "Standard"
+        ],
+        "extruder_nozzle_slot": [
+          "0",
+          "1"
+        ],
+        "wall_generator": "arachne",
+        "resolution": "0.006",
+        "support_top_z_distance": "0.08",
+        "wall_loops": "3",
+        "enable_support": "1",
+        "support_type": "tree(auto)",
+        "support_threshold_angle": "15",
+        "layer_height": "0.08",
+        "initial_layer_print_height": "0.2",
+        "sparse_infill_density": "15%",
+        "nozzle_temperature": [
+          "220",
+          "220",
+          "220",
+          "220",
+          "220",
+          "220"
+        ],
+        "nozzle_temperature_initial_layer": [
+          "220",
+          "220",
+          "220",
+          "220",
+          "220",
+          "220"
+        ],
+        "textured_plate_temp": [
+          "55"
+        ],
+        "textured_plate_temp_initial_layer": [
+          "55"
+        ]
+      },
+      "unsliced": true,
+      "readback": true,
+      "objects": 1,
+      "triangles": 100160,
+      "grams": 5.808,
+      "seconds": 3293,
+      "layers": 513,
+      "support_seconds": 375.25,
+      "warning": "",
+      "parts": {
+        "H06": {
+          "stl_sha256": "8ebb4ae0cab26a67c0508422a883a70d298c5111821adf8efb091aeb804e788f",
+          "z": {
+            "expected": 41.164,
+            "first": 0.2,
+            "last": 41.16,
+            "delta": 0.004,
+            "layers": 513,
+            "gaps": []
+          },
+          "warnings": [
+            "悬垂"
+          ]
+        }
+      }
+    }
+  }
+}

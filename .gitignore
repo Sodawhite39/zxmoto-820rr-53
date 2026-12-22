@@ -1,0 +1,10 @@
+.DS_Store
+__pycache__/
+*.py[cod]
+.venv/
+*.blend[0-9]*
+*.gcode
+*.gcode.3mf
+建模源文件/work/
+建模源文件/kit/
+建模源文件/checks/

@@ -1,0 +1,8 @@
+*.3mf binary
+*.stl binary
+*.hdr binary
+*.png binary
+*.jpg binary
+*.pdf binary
+*.csv -text
+*.json -text
