@@ -1,8 +1,10 @@
 # 张雪机车 820RR · 53 号
 
+> **仅限个人打印和收藏，禁止商用和再分发。** [查看完整使用许可](./LICENSE)
+
 **1∶6 可拆装桌面模型**　·　拓竹 X2D　·　车体 116 件＋驻车架 7 件
 
-[下载打印包](<https://github.com/Sodawhite39/zxmoto-820rr-53/releases/download/v1.0.0/ZXMOTO-820RR-53-X2D-print.zip>)　·　[下载完整版](<https://github.com/Sodawhite39/zxmoto-820rr-53/releases/download/v1.0.0/ZXMOTO-820RR-53-X2D-full.zip>)　·　[16 秒拼装与爆炸展示](<https://github.com/Sodawhite39/zxmoto-820rr-53/releases/download/v1.0.0/ZXMOTO-820RR-53-X2D-assembly.mp4>)　·　[48 页装配手册](./53号-打印与组装手册.pdf)
+[下载打印包](<https://github.com/Sodawhite39/zxmoto-820rr-53/releases/latest/download/ZXMOTO-820RR-53-X2D-print.zip>)　·　[下载完整版](<https://github.com/Sodawhite39/zxmoto-820rr-53/releases/latest/download/ZXMOTO-820RR-53-X2D-full.zip>)　·　[16 秒拼装与爆炸展示](<https://github.com/Sodawhite39/zxmoto-820rr-53/releases/latest/download/ZXMOTO-820RR-53-X2D-assembly.mp4>)　·　[48 页装配手册](./53号-打印与组装手册.pdf)
 
 ![53 号赛车和驻车架的右前方视角，含贴花及精涂的模型渲染](./预览/03-带架斜前.jpg)
 
@@ -14,12 +16,12 @@
 
 | 你的用途 | 选择 | 包内内容 |
 | --- | --- | --- |
-| 第一次打印 | [打印包，约 58 MiB](https://github.com/Sodawhite39/zxmoto-820rr-53/releases/download/v1.0.0/ZXMOTO-820RR-53-X2D-print.zip) | 19 盘 X2D 工程、单件 STL、试配件、两种风挡、装配手册、贴花和用料表 |
-| 想拆看模型或自己修改 | [完整版，约 227 MiB](https://github.com/Sodawhite39/zxmoto-820rr-53/releases/download/v1.0.0/ZXMOTO-820RR-53-X2D-full.zip) | 包含打印包全部内容，另有建模源码、Blender 场景、GLB、通用分盘、分步组装视频与环绕展示 |
-| 已按 1∶6 第三版制作过整车 | [第三版补件，约 29 MiB](https://github.com/Sodawhite39/zxmoto-820rr-53/releases/download/v1.0.0/ZXMOTO-820RR-53-X2D-v3-upgrade.zip) | 24 个变更件的 9 盘补打工程。只适用于保留原比例的第三版 |
-| 只看拼装过程 | [16 秒 MP4，约 30 MiB](https://github.com/Sodawhite39/zxmoto-820rr-53/releases/download/v1.0.0/ZXMOTO-820RR-53-X2D-assembly.mp4) | 1080p，30 帧每秒，快速组装、整车、爆炸展开与复原 |
+| 第一次打印 | [打印包，约 58 MiB](https://github.com/Sodawhite39/zxmoto-820rr-53/releases/latest/download/ZXMOTO-820RR-53-X2D-print.zip) | 19 盘 X2D 工程、单件 STL、试配件、两种风挡、装配手册、贴花和用料表 |
+| 想查看结构或在本地调整模型 | [完整版，约 227 MiB](https://github.com/Sodawhite39/zxmoto-820rr-53/releases/latest/download/ZXMOTO-820RR-53-X2D-full.zip) | 包含打印包全部内容，另有建模源码、Blender 场景、GLB、通用分盘、分步组装视频与环绕展示 |
+| 已按 1∶6 第三版制作过整车 | [第三版补件，约 29 MiB](https://github.com/Sodawhite39/zxmoto-820rr-53/releases/latest/download/ZXMOTO-820RR-53-X2D-v3-upgrade.zip) | 24 个变更件的 9 盘补打工程。只适用于保留原比例的第三版 |
+| 只看拼装过程 | [16 秒 MP4，约 30 MiB](https://github.com/Sodawhite39/zxmoto-820rr-53/releases/latest/download/ZXMOTO-820RR-53-X2D-assembly.mp4) | 1080p，30 帧每秒，快速组装、整车、爆炸展开与复原 |
 
-[全部发行文件](https://github.com/Sodawhite39/zxmoto-820rr-53/releases/tag/v1.0.0) · [SHA-256 校验值](https://github.com/Sodawhite39/zxmoto-820rr-53/releases/download/v1.0.0/SHA256SUMS.txt)。GitHub 自动生成的源码压缩包不含大型场景和影片，需要这些文件请下载上表的完整版。
+[全部发行文件](https://github.com/Sodawhite39/zxmoto-820rr-53/releases/latest) · [SHA-256 校验值](https://github.com/Sodawhite39/zxmoto-820rr-53/releases/latest/download/SHA256SUMS.txt)。GitHub 自动生成的源码压缩包不含大型场景和影片，需要这些文件请下载上表的完整版。
 
 ## 从试配开始
 
@@ -45,7 +47,7 @@
 
 ## 源文件与验证
 
-- [建模源文件和重建步骤](./建模源文件/重建说明.md)含 Python、C++、依赖版本及 Blender 操作步骤。请在单独副本中生成，保持原始工程可回查。
+- [建模源文件和重建步骤](./建模源文件/重建说明.md)含 Python、C++、依赖版本及 Blender 操作步骤。请在本地副本中生成，保持原始工程可回查。
 - [单件 STL](./parts/)和[通用 3MF](./plates/)可以独立取用。发布前，用所附源码重新生成的 136 个主套件 STL 和 19 个通用几何盘与发布文件逐字节一致。设备预设和支撑保存在独立的 [X2D 工程](./Bambu_X2D/)里。
 - [原型与建模方法](./核验/原型与建模方法.md)列出公开照片、轮心定位方法及风挡轮廓的估算误差。[核验说明](./核验/核验说明.md)记录拆装、间隙、切片和使用限制。
 - 完整版的三维文件可整车查看、爆炸展开或逐件播放。[拆装播放说明](./预览/逐件拆装说明.txt)和[逐件时间表](./预览/逐件拆装时间表.csv)可定位到指定编号。
@@ -54,6 +56,10 @@
 
 ## 使用与许可
 
-这是独立制作的非官方比例模型。尺寸由公开资料和照片估算，仅供桌面展示。零件不能用于真实车辆。
+**仅限个人打印和收藏，禁止商用和再分发。**
 
-原创建模脚本采用 [MIT](./LICENSE-MIT)，可授权的原创模型、图文和演示采用 [CC BY 4.0](./LICENSE-CC-BY)。分享时请署名、链接许可并注明修改。改编贡献可以另选许可。商标、品牌图形、赞助商标识及其他第三方内容各归其权利人。详见[许可范围与素材来源](./NOTICE.md)。
+你可以为自己调整打印参数、打印零件、组装和收藏。未经另行书面许可，不得出售文件、零件或成品，不得收费代打、接单制作或用于商业宣传。原文件和修改版都不得转发、另行上传或打包分发。
+
+以上适用于本版可授权的原创模型、脚本、文档、图像和视频。此前已经依法取得的许可仍按原条款适用。商标、品牌图形及赞助商标识等权利归各自权利人。详见[个人收藏使用许可](./LICENSE)及[第三方权利说明](./NOTICE.md)。
+
+本项目为独立制作的非官方比例模型。尺寸根据公开资料和照片估算，仅供桌面展示。模型零件不可用于真实车辆。
